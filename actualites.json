@@ -1,5 +1,65 @@
 [
   {
+    "theme": "prog",
+    "date": "2026-11-29",
+    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "en": "Webz.io launches self-service dark web APIs with free monthly credits"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-29",
+    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+    "en": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-29",
+    "url": "https://dev.to/packetexchangeio/inbound-sms-done-right-webhooks-stop-and-opt-outs-from-day-one-8b2",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Inbound SMS done right: webhooks, STOP and opt-outs from day one",
+    "en": "Inbound SMS done right: webhooks, STOP and opt-outs from day one"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-29",
+    "url": "https://dev.to/vidlify/mp4-mov-mkv-or-webm-which-video-format-should-you-upload-3lok",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "MP4, MOV, MKV or WebM: which video format should you upload?",
+    "en": "MP4, MOV, MKV or WebM: which video format should you upload?"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-29",
+    "url": "https://dev.to/aplusgamesstudio/mobile-game-performance-optimization-where-to-start-16k",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Mobile Game Performance Optimization: Where to Start",
+    "en": "Mobile Game Performance Optimization: Where to Start"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-29",
+    "url": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-tomorrow-3-checks-for-tonight-moa",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight",
+    "en": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight"
+  },
+  {
     "theme": "cyber",
     "date": "2026-11-28",
     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -10,44 +70,24 @@
     "en": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-11-28",
-    "url": "https://dev.to/joho_todai/ai-keeps-finding-bugs-in-code-nobody-uses-linux-removes-8931-lines-from-its-vme-driver-12h8",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI Keeps Finding Bugs in Code Nobody Uses: Linux Removes 8,931 Lines From Its VME Driver",
-    "en": "AI Keeps Finding Bugs in Code Nobody Uses: Linux Removes 8,931 Lines From Its VME Driver"
+    "fr": "College Board confirms data breach after unauthorized password changes",
+    "en": "College Board confirms data breach after unauthorized password changes"
   },
   {
     "theme": "prog",
     "date": "2026-11-28",
-    "url": "https://dev.to/clara_sutton/commercial-office-floor-plan-ibc-table-10045-occupancy-load-engine-in-typescript-39o0",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Commercial Office Floor Plan & IBC Table 1004.5 Occupancy Load Engine in TypeScript",
-    "en": "Commercial Office Floor Plan & IBC Table 1004.5 Occupancy Load Engine in TypeScript"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-28",
-    "url": "https://dev.to/vidlify/how-to-stop-other-websites-from-embedding-your-videos-3ah7",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How to stop other websites from embedding your videos",
-    "en": "How to stop other websites from embedding your videos"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-28",
-    "url": "https://dev.to/islam_sakib_1504/woocommerce-checkout-not-working-the-eight-things-i-check-first-21h1",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "WooCommerce checkout not working? The eight things I check first",
-    "en": "WooCommerce checkout not working? The eight things I check first"
+    "fr": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "en": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
   },
   {
     "theme": "cyber",
@@ -92,36 +132,6 @@
   {
     "theme": "cyber",
     "date": "2026-11-27",
-    "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "New Boston Scientific data breach exposes personal, medical info",
-    "en": "New Boston Scientific data breach exposes personal, medical info"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-27",
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "en": "Unpatched Cacti zero-day with public PoC gives remote code execution"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "US Air Force cloud platform reportedly hacked in latest federal breach",
-    "en": "US Air Force cloud platform reportedly hacked in latest federal breach"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
     "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
     "src": "SecurityWeek",
     "img": null,
@@ -148,16 +158,6 @@
     "credit": null,
     "fr": "Hex Package Manager Warns of Potential Data Breach",
     "en": "Hex Package Manager Warns of Potential Data Breach"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-    "en": "SAP Confirms Cyberattack, Source Code Reportedly Compromised"
   },
   {
     "theme": "prog",
