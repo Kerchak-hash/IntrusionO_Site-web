@@ -1,13 +1,173 @@
 [
   {
-    "theme": "prog",
-    "date": "2026-11-29",
-    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "en": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "en": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "en": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "en": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Webz.io launches self-service dark web APIs with free monthly credits",
-    "en": "Webz.io launches self-service dark web APIs with free monthly credits"
+    "fr": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "en": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "AI agents can cut security corners—and you wouldn’t even notice",
+    "en": "AI agents can cut security corners—and you wouldn’t even notice"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Insurance provider Pacific Blue Cross investigates cyberattack",
+    "en": "Insurance provider Pacific Blue Cross investigates cyberattack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+    "en": "AI-powered React2Keys campaign steals secrets from 400 organizations"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+    "en": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Boston Scientific Data Breach Exposes 177,000 People",
+    "en": "Boston Scientific Data Breach Exposes 177,000 People"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+    "en": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-30",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "src": "GitHub Blog",
+    "img": null,
+    "credit": null,
+    "fr": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "en": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-11-30",
+    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "src": "GitHub Blog",
+    "img": null,
+    "credit": null,
+    "fr": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "en": "Private vulnerability reporting is reshaping open source security on GitHub"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-30",
+    "url": "https://dev.to/_guptakanakjaiprakash/-linear-regression-a-beginners-guide-with-python-category-machine-learning-data-53ee",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "# Linear Regression – A Beginner's Guide with Python **Category:** Machine Learning | Data Science",
+    "en": "# Linear Regression – A Beginner's Guide with Python **Category:** Machine Learning | Data Science"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-11-30",
+    "url": "https://dev.to/ellisthornton7395/marketplace-app-backups-user-uploads-database-dumps-object-storage-and-expiry-52i0",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Marketplace App Backups: User Uploads, Database Dumps, Object Storage, and Expiry",
+    "en": "Marketplace App Backups: User Uploads, Database Dumps, Object Storage, and Expiry"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-30",
+    "url": "https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Don't trust the paragraph: validating AI call summaries against the transcript in Python",
+    "en": "Don't trust the paragraph: validating AI call summaries against the transcript in Python"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-11-30",
+    "url": "https://dev.to/abernathycross6857/nodejs-uptime-monitoring-how-to-limit-small-saas-health-endpoint-data-516b",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Node.js Uptime Monitoring: How to Limit Small SaaS Health Endpoint Data",
+    "en": "Node.js Uptime Monitoring: How to Limit Small SaaS Health Endpoint Data"
   },
   {
     "theme": "cyber",
@@ -18,146 +178,6 @@
     "credit": null,
     "fr": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
     "en": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-29",
-    "url": "https://dev.to/packetexchangeio/inbound-sms-done-right-webhooks-stop-and-opt-outs-from-day-one-8b2",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Inbound SMS done right: webhooks, STOP and opt-outs from day one",
-    "en": "Inbound SMS done right: webhooks, STOP and opt-outs from day one"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-29",
-    "url": "https://dev.to/vidlify/mp4-mov-mkv-or-webm-which-video-format-should-you-upload-3lok",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "MP4, MOV, MKV or WebM: which video format should you upload?",
-    "en": "MP4, MOV, MKV or WebM: which video format should you upload?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-29",
-    "url": "https://dev.to/aplusgamesstudio/mobile-game-performance-optimization-where-to-start-16k",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Mobile Game Performance Optimization: Where to Start",
-    "en": "Mobile Game Performance Optimization: Where to Start"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-29",
-    "url": "https://dev.to/getversyka/claude-sonnet-45-shuts-down-tomorrow-3-checks-for-tonight-moa",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight",
-    "en": "Claude Sonnet 4.5 shuts down tomorrow: 3 checks for tonight"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-28",
-    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "en": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-28",
-    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "College Board confirms data breach after unauthorized password changes",
-    "en": "College Board confirms data breach after unauthorized password changes"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-28",
-    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "en": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "en": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "en": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "en": "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "pCloud confirms password manager hack after suspicious login alerts",
-    "en": "pCloud confirms password manager hack after suspicious login alerts"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-    "en": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "100,000 Potentially Impacted by Colorado Data Breach",
-    "en": "100,000 Potentially Impacted by Colorado Data Breach"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-27",
-    "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Hex Package Manager Warns of Potential Data Breach",
-    "en": "Hex Package Manager Warns of Potential Data Breach"
   },
   {
     "theme": "prog",
@@ -178,25 +198,5 @@
     "credit": null,
     "fr": "How to choose the next safe step in application modernization",
     "en": "How to choose the next safe step in application modernization"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-24",
-    "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "These are the gifts developers will actually want",
-    "en": "These are the gifts developers will actually want"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-19",
-    "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "The best things in open source are built together",
-    "en": "The best things in open source are built together"
   }
 ]
