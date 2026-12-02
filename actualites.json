@@ -1,118 +1,168 @@
 [
   {
+    "theme": "prog",
+    "date": "2026-12-02",
+    "url": "https://dev.to/cdsecuritylab/virustotal-in-claude-check-a-file-hash-by-asking-googles-official-mcp-server-4n4a",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "VirusTotal in Claude: Check a File Hash by Asking (Google's Official MCP Server)",
+    "en": "VirusTotal in Claude: Check a File Hash by Asking (Google's Official MCP Server)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-02",
+    "url": "https://dev.to/yanng981/hiding-a-message-until-a-date-without-trusting-the-browser-2nj1",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Hiding a message until a date, without trusting the browser",
+    "en": "Hiding a message until a date, without trusting the browser"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-02",
+    "url": "https://dev.to/neuralnair/volatility-the-decomposition-axis-architects-ignore-21n5",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Volatility: The Decomposition Axis Architects Ignore",
+    "en": "Volatility: The Decomposition Axis Architects Ignore"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-02",
+    "url": "https://dev.to/neuralnair/five-ways-to-decompose-a-system-and-what-each-misses-722",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Five Ways to Decompose a System, and What Each Misses",
+    "en": "Five Ways to Decompose a System, and What Each Misses"
+  },
+  {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "date": "2026-12-01",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-    "en": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
+    "fr": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "en": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "date": "2026-12-01",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-    "en": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+    "fr": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+    "en": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
   },
   {
-    "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "theme": "prog",
+    "date": "2026-12-01",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-    "en": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
+    "fr": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+    "en": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "date": "2026-12-01",
+    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-    "en": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
+    "fr": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+    "en": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "date": "2026-12-01",
+    "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-    "en": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+    "fr": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+    "en": "Docker Sandboxes bug could leak AI API keys via malicious updates"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+    "date": "2026-12-01",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI agents can cut security corners—and you wouldn’t even notice",
-    "en": "AI agents can cut security corners—and you wouldn’t even notice"
+    "fr": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "en": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "date": "2026-12-01",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Insurance provider Pacific Blue Cross investigates cyberattack",
-    "en": "Insurance provider Pacific Blue Cross investigates cyberattack"
+    "fr": "UK probes suspected AI-powered cyberattack on pensions department",
+    "en": "UK probes suspected AI-powered cyberattack on pensions department"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+    "date": "2026-12-01",
+    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-    "en": "AI-powered React2Keys campaign steals secrets from 400 organizations"
+    "fr": "Canada says AI-driven attack breached its export permit system",
+    "en": "Canada says AI-driven attack breached its export permit system"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+    "date": "2026-12-01",
+    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-    "en": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask"
+    "fr": "easyDNS Data Breach Impacts Customer Information",
+    "en": "easyDNS Data Breach Impacts Customer Information"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+    "date": "2026-12-01",
+    "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Boston Scientific Data Breach Exposes 177,000 People",
-    "en": "Boston Scientific Data Breach Exposes 177,000 People"
+    "fr": "Typo3 CMS Vulnerability Exploited in Attacks",
+    "en": "Typo3 CMS Vulnerability Exploited in Attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "date": "2026-12-01",
+    "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-    "en": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
+    "fr": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+    "en": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-01",
+    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "en": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation"
   },
   {
     "theme": "prog",
     "date": "2026-11-30",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "src": "GitHub Blog",
     "img": null,
     "credit": null,
@@ -122,7 +172,7 @@
   {
     "theme": "cyber",
     "date": "2026-11-30",
-    "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
     "src": "GitHub Blog",
     "img": null,
     "credit": null,
@@ -131,58 +181,8 @@
   },
   {
     "theme": "prog",
-    "date": "2026-11-30",
-    "url": "https://dev.to/_guptakanakjaiprakash/-linear-regression-a-beginners-guide-with-python-category-machine-learning-data-53ee",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "# Linear Regression – A Beginner's Guide with Python **Category:** Machine Learning | Data Science",
-    "en": "# Linear Regression – A Beginner's Guide with Python **Category:** Machine Learning | Data Science"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-11-30",
-    "url": "https://dev.to/ellisthornton7395/marketplace-app-backups-user-uploads-database-dumps-object-storage-and-expiry-52i0",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Marketplace App Backups: User Uploads, Database Dumps, Object Storage, and Expiry",
-    "en": "Marketplace App Backups: User Uploads, Database Dumps, Object Storage, and Expiry"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-30",
-    "url": "https://dev.to/callkarma/dont-trust-the-paragraph-validating-ai-call-summaries-against-the-transcript-in-python-1a9f",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Don't trust the paragraph: validating AI call summaries against the transcript in Python",
-    "en": "Don't trust the paragraph: validating AI call summaries against the transcript in Python"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-30",
-    "url": "https://dev.to/abernathycross6857/nodejs-uptime-monitoring-how-to-limit-small-saas-health-endpoint-data-516b",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Node.js Uptime Monitoring: How to Limit Small SaaS Health Endpoint Data",
-    "en": "Node.js Uptime Monitoring: How to Limit Small SaaS Health Endpoint Data"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-29",
-    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-    "en": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted"
-  },
-  {
-    "theme": "prog",
     "date": "2026-11-25",
-    "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
     "src": "GitHub Blog",
     "img": null,
     "credit": null,
@@ -192,7 +192,7 @@
   {
     "theme": "prog",
     "date": "2026-11-25",
-    "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
     "src": "GitHub Blog",
     "img": null,
     "credit": null,
