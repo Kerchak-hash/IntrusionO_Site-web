@@ -1,163 +1,163 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-03",
-    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "date": "2026-12-04",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "en": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+    "fr": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "en": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-03",
-    "url": "https://dev.to/banyan_cloud/when-your-supplier-is-the-breach-377e",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "When your supplier is the breach",
-    "en": "When your supplier is the breach"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-03",
-    "url": "https://dev.to/automatadotsale/last30days-an-agent-skill-that-searches-people-not-editors-2php",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "last30days: an agent skill that searches people, not editors",
-    "en": "last30days: an agent skill that searches people, not editors"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-03",
-    "url": "https://dev.to/hassan_4e2f0901edda/your-ai-agent-followed-the-procedure-which-version-1dbg",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Your AI Agent Followed the Procedure. Which Version?",
-    "en": "Your AI Agent Followed the Procedure. Which Version?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-03",
-    "url": "https://dev.to/techscrope/crawled-but-not-indexed-6-practical-fixes-for-wordpress-sites-c4g",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Crawled but Not Indexed? 6 Practical Fixes for WordPress Sites",
-    "en": "Crawled but Not Indexed? 6 Practical Fixes for WordPress Sites"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-02",
-    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "date": "2026-12-04",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "en": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction"
+    "fr": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "en": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data"
   },
   {
-    "theme": "maint",
-    "date": "2026-12-02",
-    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "theme": "cyber",
+    "date": "2026-12-04",
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "en": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access"
+    "fr": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "en": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "date": "2026-12-04",
+    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "en": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
+    "fr": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+    "en": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "date": "2026-12-04",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-    "en": "Osaic Wealth data breach impacts personal info of 3.3 million people"
+    "fr": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "en": "Hackers use 820 YouTube videos to spread Roblox-themed malware"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "date": "2026-12-04",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-    "en": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+    "fr": "OpenEMR healthcare software bugs exploited for credential theft",
+    "en": "OpenEMR healthcare software bugs exploited for credential theft"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+    "date": "2026-12-04",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New TZRat Android malware silently livestreams victims’ screens",
-    "en": "New TZRat Android malware silently livestreams victims’ screens"
+    "fr": "Hackers now exploiting critical Veeam flaws patched in August",
+    "en": "Hackers now exploiting critical Veeam flaws patched in August"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "date": "2026-12-04",
+    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-    "en": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
+    "fr": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "en": "Meta faces massive EU fine over Facebook, Instagram scam ads"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+    "date": "2026-12-04",
+    "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-    "en": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model"
+    "fr": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "en": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+    "date": "2026-12-04",
+    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Mint Security Emerges From Stealth With $35 Million in Funding",
-    "en": "Mint Security Emerges From Stealth With $35 Million in Funding"
+    "fr": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "en": "DoorDash User Information Compromised in AI-Assisted Attack"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+    "date": "2026-12-04",
+    "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "2026 CISO Salary Report: Company Size Matters More Than AI",
-    "en": "2026 CISO Salary Report: Company Size Matters More Than AI"
+    "fr": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "en": "Acquia Data Breach Puts Customer Credentials at Risk"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-02",
-    "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+    "date": "2026-12-04",
+    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Chrome 158 Update Patches 229 Vulnerabilities",
-    "en": "Chrome 158 Update Patches 229 Vulnerabilities"
+    "fr": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+    "en": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-04",
+    "url": "https://dev.to/rakshitahooda/i-tried-to-make-ai-watch-the-road-so-humans-dont-have-to-and-here-is-what-broke-47dp",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "I tried to make AI watch the road so humans don't have to (and here is what broke)",
+    "en": "I tried to make AI watch the road so humans don't have to (and here is what broke)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-04",
+    "url": "https://dev.to/paste_ready_engineer/wang-nian-hui-bounenkai-can-you-skip-the-year-end-party-in-japan-2mn6",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "忘年会 (bounenkai): can you skip the year-end party in Japan?",
+    "en": "忘年会 (bounenkai): can you skip the year-end party in Japan?"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-04",
+    "url": "https://dev.to/josh99smith/a-lighthouse-best-practices-sweep-console-errors-deprecated-apis-and-third-party-cookies-across-4pfb",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "A Lighthouse Best Practices sweep: console errors, deprecated APIs and third-party cookies across your pages",
+    "en": "A Lighthouse Best Practices sweep: console errors, deprecated APIs and third-party cookies across your pages"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-04",
+    "url": "https://dev.to/acecoolguydev/your-ai-api-returned-200-ok-your-user-got-half-an-answer-5g9d",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Your AI API Returned 200 OK. Your User Got Half an Answer.",
+    "en": "Your AI API Returned 200 OK. Your User Got Half an Answer."
   },
   {
     "theme": "prog",
