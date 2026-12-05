@@ -1,37 +1,7 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-    "en": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-    "en": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "en": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
     "src": "The Hacker News",
     "img": null,
@@ -41,43 +11,123 @@
   },
   {
     "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "date": "2026-12-05",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "The State of Cybersecurity in the Age of AI",
+    "en": "The State of Cybersecurity in the Age of AI"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "en": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "en": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-    "en": "Hackers use 820 YouTube videos to spread Roblox-themed malware"
+    "fr": "GL.iNet admits using reverse shells on routers during breach response",
+    "en": "GL.iNet admits using reverse shells on routers during breach response"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "en": "CTM360: Fake Google Play and App Store pages push casino scams"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-05",
+    "url": "https://dev.to/puritanic/moving-a-sqlite-database-aside-without-losing-its-wal-9pl",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Moving a SQLite database aside without losing its WAL",
+    "en": "Moving a SQLite database aside without losing its WAL"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://dev.to/shivang_patel_forshtec/ocsf-is-becoming-an-important-design-decision-should-your-security-product-support-it-now-4enm",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "OCSF Is Becoming an Important Design Decision. Should Your Security Product Support It Now?",
+    "en": "OCSF Is Becoming an Important Design Decision. Should Your Security Product Support It Now?"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-05",
+    "url": "https://dev.to/athira_venugopal_3d2648f0/why-edtech-startups-stall-at-series-a-and-how-a-fast-track-scaling-operations-system-fixes-it-mmm",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Why Edtech Startups Stall at Series A—And How a Fast-Track Scaling Operations System Fixes It",
+    "en": "Why Edtech Startups Stall at Series A—And How a Fast-Track Scaling Operations System Fixes It"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-12-05",
+    "url": "https://dev.to/puritanic/keeping-a-paged-list-load-from-undoing-row-updates-made-while-it-runs-4d0n",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Keeping a paged list load from undoing row updates made while it runs",
+    "en": "Keeping a paged list load from undoing row updates made while it runs"
   },
   {
     "theme": "cyber",
     "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "OpenEMR healthcare software bugs exploited for credential theft",
-    "en": "OpenEMR healthcare software bugs exploited for credential theft"
+    "fr": "G.SKILL website hacked to distribute malware in software downloads",
+    "en": "G.SKILL website hacked to distribute malware in software downloads"
   },
   {
     "theme": "cyber",
     "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Hackers now exploiting critical Veeam flaws patched in August",
-    "en": "Hackers now exploiting critical Veeam flaws patched in August"
+    "fr": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "en": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
   },
   {
     "theme": "cyber",
     "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-    "src": "BleepingComputer",
+    "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-    "en": "Meta faces massive EU fine over Facebook, Instagram scam ads"
+    "fr": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+    "en": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities"
   },
   {
     "theme": "cyber",
@@ -108,56 +158,6 @@
     "credit": null,
     "fr": "Acquia Data Breach Puts Customer Credentials at Risk",
     "en": "Acquia Data Breach Puts Customer Credentials at Risk"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-    "en": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-04",
-    "url": "https://dev.to/rakshitahooda/i-tried-to-make-ai-watch-the-road-so-humans-dont-have-to-and-here-is-what-broke-47dp",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "I tried to make AI watch the road so humans don't have to (and here is what broke)",
-    "en": "I tried to make AI watch the road so humans don't have to (and here is what broke)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-04",
-    "url": "https://dev.to/paste_ready_engineer/wang-nian-hui-bounenkai-can-you-skip-the-year-end-party-in-japan-2mn6",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "忘年会 (bounenkai): can you skip the year-end party in Japan?",
-    "en": "忘年会 (bounenkai): can you skip the year-end party in Japan?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-04",
-    "url": "https://dev.to/josh99smith/a-lighthouse-best-practices-sweep-console-errors-deprecated-apis-and-third-party-cookies-across-4pfb",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "A Lighthouse Best Practices sweep: console errors, deprecated APIs and third-party cookies across your pages",
-    "en": "A Lighthouse Best Practices sweep: console errors, deprecated APIs and third-party cookies across your pages"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-04",
-    "url": "https://dev.to/acecoolguydev/your-ai-api-returned-200-ok-your-user-got-half-an-answer-5g9d",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Your AI API Returned 200 OK. Your User Got Half an Answer.",
-    "en": "Your AI API Returned 200 OK. Your User Got Half an Answer."
   },
   {
     "theme": "prog",
