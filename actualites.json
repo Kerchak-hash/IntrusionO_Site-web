@@ -1,5 +1,65 @@
 [
   {
+    "theme": "prog",
+    "date": "2026-12-06",
+    "url": "https://dev.to/viswa_jagadeesan_cdcc69d3/claude-code-permissionrequest-hooks-answer-allow-this-from-your-own-code-31ag",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Claude Code PermissionRequest hooks: answer \"Allow this?\" from your own code",
+    "en": "Claude Code PermissionRequest hooks: answer \"Allow this?\" from your own code"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-06",
+    "url": "https://dev.to/tiltedlunar123/security-hardening-questions-name-the-device-first-2779",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Security+ Hardening Questions: Name the Device First",
+    "en": "Security+ Hardening Questions: Name the Device First"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-06",
+    "url": "https://dev.to/icdepo/a-reel-photo-proves-nothing-how-we-grade-discontinued-stock-489j",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "A Reel Photo Proves Nothing: How We Grade Discontinued Stock",
+    "en": "A Reel Photo Proves Nothing: How We Grade Discontinued Stock"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-06",
+    "url": "https://dev.to/ming_li_ead2e65162fc4a601/building-1ms-reaction-time-cognitive-game-simulators-in-the-browser-13d6",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Building 1ms Reaction-Time Cognitive Game Simulators in the Browser",
+    "en": "Building 1ms Reaction-Time Cognitive Game Simulators in the Browser"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "en": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-05",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "en": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+  },
+  {
     "theme": "cyber",
     "date": "2026-12-05",
     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -22,22 +82,22 @@
   {
     "theme": "cyber",
     "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "en": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+    "fr": "Mixpanel discloses new security breach impacting customers",
+    "en": "Mixpanel discloses new security breach impacting customers"
   },
   {
     "theme": "cyber",
     "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-    "en": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
+    "fr": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "en": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
   },
   {
     "theme": "cyber",
@@ -60,64 +120,14 @@
     "en": "CTM360: Fake Google Play and App Store pages push casino scams"
   },
   {
-    "theme": "prog",
-    "date": "2026-12-05",
-    "url": "https://dev.to/puritanic/moving-a-sqlite-database-aside-without-losing-its-wal-9pl",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Moving a SQLite database aside without losing its WAL",
-    "en": "Moving a SQLite database aside without losing its WAL"
-  },
-  {
     "theme": "cyber",
     "date": "2026-12-05",
-    "url": "https://dev.to/shivang_patel_forshtec/ocsf-is-becoming-an-important-design-decision-should-your-security-product-support-it-now-4enm",
-    "src": "DEV Community",
+    "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "OCSF Is Becoming an Important Design Decision. Should Your Security Product Support It Now?",
-    "en": "OCSF Is Becoming an Important Design Decision. Should Your Security Product Support It Now?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-05",
-    "url": "https://dev.to/athira_venugopal_3d2648f0/why-edtech-startups-stall-at-series-a-and-how-a-fast-track-scaling-operations-system-fixes-it-mmm",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Why Edtech Startups Stall at Series A—And How a Fast-Track Scaling Operations System Fixes It",
-    "en": "Why Edtech Startups Stall at Series A—And How a Fast-Track Scaling Operations System Fixes It"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-05",
-    "url": "https://dev.to/puritanic/keeping-a-paged-list-load-from-undoing-row-updates-made-while-it-runs-4d0n",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Keeping a paged list load from undoing row updates made while it runs",
-    "en": "Keeping a paged list load from undoing row updates made while it runs"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "G.SKILL website hacked to distribute malware in software downloads",
-    "en": "G.SKILL website hacked to distribute malware in software downloads"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "en": "Critical JetBrains TeamCity flaw exploited to hijack build agents"
+    "fr": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+    "en": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
   },
   {
     "theme": "cyber",
@@ -148,16 +158,6 @@
     "credit": null,
     "fr": "DoorDash User Information Compromised in AI-Assisted Attack",
     "en": "DoorDash User Information Compromised in AI-Assisted Attack"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Acquia Data Breach Puts Customer Credentials at Risk",
-    "en": "Acquia Data Breach Puts Customer Credentials at Risk"
   },
   {
     "theme": "prog",
