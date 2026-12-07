@@ -1,163 +1,173 @@
 [
   {
-    "theme": "prog",
-    "date": "2026-12-06",
-    "url": "https://dev.to/viswa_jagadeesan_cdcc69d3/claude-code-permissionrequest-hooks-answer-allow-this-from-your-own-code-31ag",
-    "src": "DEV Community",
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Claude Code PermissionRequest hooks: answer \"Allow this?\" from your own code",
-    "en": "Claude Code PermissionRequest hooks: answer \"Allow this?\" from your own code"
+    "fr": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "en": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-06",
-    "url": "https://dev.to/tiltedlunar123/security-hardening-questions-name-the-device-first-2779",
-    "src": "DEV Community",
+    "date": "2026-12-07",
+    "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Security+ Hardening Questions: Name the Device First",
-    "en": "Security+ Hardening Questions: Name the Device First"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-06",
-    "url": "https://dev.to/icdepo/a-reel-photo-proves-nothing-how-we-grade-discontinued-stock-489j",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "A Reel Photo Proves Nothing: How We Grade Discontinued Stock",
-    "en": "A Reel Photo Proves Nothing: How We Grade Discontinued Stock"
+    "fr": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "en": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It"
   },
   {
     "theme": "prog",
-    "date": "2026-12-06",
-    "url": "https://dev.to/ming_li_ead2e65162fc4a601/building-1ms-reaction-time-cognitive-game-simulators-in-the-browser-13d6",
+    "date": "2026-12-07",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "en": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "en": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "HashiCorp GitHub breach exposes keys used to publish software",
+    "en": "HashiCorp GitHub breach exposes keys used to publish software"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "en": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "DoorDash hack allegedly exposed 274 million email addresses",
+    "en": "DoorDash hack allegedly exposed 274 million email addresses"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-12-07",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "TeamViewer urges customers to patch max severity RCE chain",
+    "en": "TeamViewer urges customers to patch max severity RCE chain"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+    "en": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+    "en": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "US Power Giant NRG Reveals Customer Data Theft",
+    "en": "US Power Giant NRG Reveals Customer Data Theft"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-07",
+    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Mixpanel Resets Credentials in Response to Cyberattack",
+    "en": "Mixpanel Resets Credentials in Response to Cyberattack"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-07",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "src": "GitHub Blog",
+    "img": null,
+    "credit": null,
+    "fr": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "en": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-07",
+    "url": "https://dev.to/andre_vanschalkwyk_b7565/why-gantt-apps-sometimes-rewrite-your-jira-dates-and-a-checklist-for-planning-safely-38fm",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Building 1ms Reaction-Time Cognitive Game Simulators in the Browser",
-    "en": "Building 1ms Reaction-Time Cognitive Game Simulators in the Browser"
+    "fr": "Why Gantt apps sometimes rewrite your Jira dates (and a checklist for planning safely)",
+    "en": "Why Gantt apps sometimes rewrite your Jira dates (and a checklist for planning safely)"
   },
   {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "src": "The Hacker News",
+    "theme": "prog",
+    "date": "2026-12-07",
+    "url": "https://dev.to/iamrohit0229/spring-ai-valid-json-is-not-valid-business-data-23kn",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "en": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+    "fr": "Spring AI : Valid JSON Is Not Valid Business Data",
+    "en": "Spring AI : Valid JSON Is Not Valid Business Data"
   },
   {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "src": "The Hacker News",
+    "theme": "prog",
+    "date": "2026-12-07",
+    "url": "https://dev.to/harishkotra/giving-my-ai-agent-a-face-building-a-real-time-desk-companion-on-a-dead-smart-display-48fc",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "en": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+    "fr": "Giving my AI agent a face: building a real-time desk companion on a dead smart display",
+    "en": "Giving my AI agent a face: building a real-time desk companion on a dead smart display"
   },
   {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-    "src": "The Hacker News",
+    "theme": "prog",
+    "date": "2026-12-07",
+    "url": "https://dev.to/dinukranaweera/4-android-gotchas-i-hit-shipping-a-kotlin-multiplatform-app-to-google-play-5812",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "en": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "The State of Cybersecurity in the Age of AI",
-    "en": "The State of Cybersecurity in the Age of AI"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Mixpanel discloses new security breach impacting customers",
-    "en": "Mixpanel discloses new security breach impacting customers"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-    "en": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "GL.iNet admits using reverse shells on routers during breach response",
-    "en": "GL.iNet admits using reverse shells on routers during breach response"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "CTM360: Fake Google Play and App Store pages push casino scams",
-    "en": "CTM360: Fake Google Play and App Store pages push casino scams"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-05",
-    "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-    "en": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-    "en": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-    "en": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-04",
-    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "DoorDash User Information Compromised in AI-Assisted Attack",
-    "en": "DoorDash User Information Compromised in AI-Assisted Attack"
+    "fr": "4 Android gotchas I hit shipping a Kotlin Multiplatform app to Google Play",
+    "en": "4 Android gotchas I hit shipping a Kotlin Multiplatform app to Google Play"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "Private vulnerability reporting is reshaping open source security on GitHub",
     "en": "Private vulnerability reporting is reshaping open source security on GitHub"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-25",
-    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Art of play in the age of AI",
-    "en": "Art of play in the age of AI"
   }
 ]
