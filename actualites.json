@@ -1,163 +1,193 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+    "date": "2026-12-09",
+    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "5 AI Attacks of 2026: What to Test on Your Website Now",
-    "en": "5 AI Attacks of 2026: What to Test on Your Website Now"
+    "fr": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "en": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "en": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "en": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "en": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "en": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "en": "What Social Engineering Attacks in 2026 Taught Us About Identity Security"
   },
   {
     "theme": "maint",
-    "date": "2026-12-08",
-    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-    "en": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "en": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "en": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "date": "2026-12-09",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Nestlé investigates cyberattack claimed by two hacking groups",
-    "en": "Nestlé investigates cyberattack claimed by two hacking groups"
+    "fr": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "en": "Microsoft resolves SQL Server issues caused by Windows updates"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "date": "2026-12-09",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "en": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
+    "fr": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "en": "Emperador ransomware uses new SystemKiller tool to disable security"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-    "en": "CISA orders feds to mitigate exploited Exchange flaw by Thursday"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Australia Post discloses data breach affecting 5 million customers",
-    "en": "Australia Post discloses data breach affecting 5 million customers"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+    "date": "2026-12-09",
+    "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-    "en": "Kora Security Emerges From Stealth Mode With $20 Million in Funding"
+    "fr": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+    "en": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+    "date": "2026-12-09",
+    "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-    "en": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity"
+    "fr": "Australia Post Data Breach Impacts 5.3 Million People",
+    "en": "Australia Post Data Breach Impacts 5.3 Million People"
   },
   {
     "theme": "maint",
-    "date": "2026-12-08",
-    "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+    "date": "2026-12-09",
+    "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "SAP Patches Critical Flaws on December 2026 Patch Day",
-    "en": "SAP Patches Critical Flaws on December 2026 Patch Day"
+    "fr": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+    "en": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-08",
-    "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+    "date": "2026-12-09",
+    "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "HashiCorp Restricts Software Releases Following Cyberattack",
-    "en": "HashiCorp Restricts Software Releases Following Cyberattack"
+    "fr": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+    "en": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-09",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "src": "GitHub Blog",
+    "img": null,
+    "credit": null,
+    "fr": "Creative coding from algoraves to quantum computing",
+    "en": "Creative coding from algoraves to quantum computing"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-09",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "src": "GitHub Blog",
+    "img": null,
+    "credit": null,
+    "fr": "12 years of the GitHub Security Bug Bounty program",
+    "en": "12 years of the GitHub Security Bug Bounty program"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-09",
+    "url": "https://dev.to/johnettagaweraks/risk-triage-for-a-71-jira-reflected-xss-2kb5",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Risk Triage for a 7.1 Jira Reflected XSS",
+    "en": "Risk Triage for a 7.1 Jira Reflected XSS"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-09",
+    "url": "https://dev.to/eaglebk/unsafe-rust-and-ffi-raw-pointers-undefined-behavior-miri-and-c-bindings-54i5",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Unsafe Rust and FFI: Raw Pointers, Undefined Behavior, Miri, and C Bindings",
+    "en": "Unsafe Rust and FFI: Raw Pointers, Undefined Behavior, Miri, and C Bindings"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-09",
+    "url": "https://dev.to/oxfordedueu/ai-courses-for-beginners-how-to-learn-ai-without-coding-step-by-step-5gjg",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "AI Courses for Beginners: How to Learn AI Without Coding, Step by Step",
+    "en": "AI Courses for Beginners: How to Learn AI Without Coding, Step by Step"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-09",
+    "url": "https://dev.to/mustafa_gkmen_d2f5ffd402/real-world-plc-scada-engineering-cold-storage-automation-high-speed-cut-to-length-machines-and-g41",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Real-World PLC & SCADA Engineering: Cold Storage Automation, High-Speed Cut-to-Length Machines, and Industrial Barcode Integration",
+    "en": "Real-World PLC & SCADA Engineering: Cold Storage Automation, High-Speed Cut-to-Length Machines, and Industrial Barcode Integration"
   },
   {
     "theme": "prog",
     "date": "2026-12-08",
-    "url": "https://dev.to/aft3r_d0t/not-every-flake-is-the-same-flake-350c",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Not every flake is the same flake",
-    "en": "Not every flake is the same flake"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-08",
-    "url": "https://dev.to/clara_sutton/coding-a-baseboard-crown-molding-doorwindow-casing-trim-cut-list-engine-in-typescript-2ncd",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Coding a Baseboard, Crown Molding & Door/Window Casing Trim Cut-List Engine in TypeScript",
-    "en": "Coding a Baseboard, Crown Molding & Door/Window Casing Trim Cut-List Engine in TypeScript"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-08",
-    "url": "https://dev.to/apprs_6334/the-category-your-encoder-never-saw-a-three-column-check-you-can-do-on-paper-5130",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "The Category Your Encoder Never Saw: A Three-Column Check You Can Do on Paper",
-    "en": "The Category Your Encoder Never Saw: A Three-Column Check You Can Do on Paper"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-08",
-    "url": "https://dev.to/shashwatbishwen/is-ai-about-to-break-the-encryption-that-protects-the-internet-2f6d",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Is AI About to Break the Encryption That Protects the Internet?",
-    "en": "Is AI About to Break the Encryption That Protects the Internet?"
+    "fr": "Secure your repository in two minutes with gh secure",
+    "en": "Secure your repository in two minutes with gh secure"
   },
   {
     "theme": "prog",
@@ -168,35 +198,5 @@
     "credit": null,
     "fr": "Copilot Fusion: #1 among coding agents, at one-third the cost",
     "en": "Copilot Fusion: #1 among coding agents, at one-third the cost"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-02",
-    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "How do you build securely when AI is writing more of the code?",
-    "en": "How do you build securely when AI is writing more of the code?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-11-30",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "en": "More agents, fewer blind spots: Inside GitHub Copilot code review"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-11-30",
-    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "en": "Private vulnerability reporting is reshaping open source security on GitHub"
   }
 ]
