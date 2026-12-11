@@ -2,122 +2,172 @@
   {
     "theme": "cyber",
     "date": "2026-12-11",
-    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-    "en": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    "fr": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "en": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "date": "2026-12-11",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-    "en": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    "fr": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "en": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
   },
   {
-    "theme": "maint",
-    "date": "2026-12-10",
-    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-    "en": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories"
+    "fr": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "en": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "en": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "en": "Ryanair data breach at payment provider impacts 500,000 passengers"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+    "en": "Logitech Harmony cloud outage leaves TV remotes unusable for days"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Czech government shuts down IT systems to contain cyberattack",
+    "en": "Czech government shuts down IT systems to contain cyberattack"
   },
   {
     "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-    "en": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "date": "2026-12-11",
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "en": "New TurnTag ICS malware changed settings in attacks on water utilities"
+    "fr": "Unpatched critical orjson Python library flaws allow code execution",
+    "en": "Unpatched critical orjson Python library flaws allow code execution"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-    "en": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-    "en": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Threat hunting with Wazuh: Finding threats that evade detection",
-    "en": "Threat hunting with Wazuh: Finding threats that evade detection"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+    "date": "2026-12-11",
+    "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-    "en": "Exploitation of NemesIIS .NET Framework Flaw Surges"
+    "fr": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "en": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+    "en": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+    "en": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-11",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "en": "GitHub Confirms Customer Data Stolen in May Cyberattack"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-11",
+    "url": "https://dev.to/octastrand/how-i-built-a-multi-agent-cockpit-with-step-by-step-thought-traces-and-50-language-localization-5c84",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How I Built a Multi-Agent Cockpit with Step-by-Step Thought Traces and 50-Language Localization",
+    "en": "How I Built a Multi-Agent Cockpit with Step-by-Step Thought Traces and 50-Language Localization"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-11",
+    "url": "https://dev.to/princejwesley/a-small-files-workload-with-git-clone-34ke",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "A small-files workload with git clone",
+    "en": "A small-files workload with git clone"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-11",
+    "url": "https://dev.to/metexxoo/how-we-built-a-100100-pagespeed-wordpress-resource-directory-theme-open-source-gplv2-37mc",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How We Built a 100/100 PageSpeed WordPress Resource Directory Theme (Open-Source GPLv2+)",
+    "en": "How We Built a 100/100 PageSpeed WordPress Resource Directory Theme (Open-Source GPLv2+)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-11",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-404-can-leave-a-question-open-2d8h",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "A 404 Can Leave a Question Open",
+    "en": "A 404 Can Leave a Question Open"
   },
   {
     "theme": "cyber",
     "date": "2026-12-10",
-    "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-    "src": "SecurityWeek",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-    "en": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-    "en": "Nestle Confirms Hackers Accessed Employee and Consumer Data"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-    "en": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says"
+    "fr": "Update on the May 2026 GitHub security incident",
+    "en": "Update on the May 2026 GitHub security incident"
   },
   {
     "theme": "prog",
@@ -128,46 +178,6 @@
     "credit": null,
     "fr": "GitHub availability report: November 2026",
     "en": "GitHub availability report: November 2026"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://dev.to/cx858888prog/feed-grow-come-back-a-localstorage-aquarium-for-a-doodle-fish-game-4f13",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Feed, grow, come back: a localStorage aquarium for a doodle fish game",
-    "en": "Feed, grow, come back: a localStorage aquarium for a doodle fish game"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://dev.to/viswaretas_kotra/how-many-words-are-1000-or-10000-tokens-3me2",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How many words are 1,000 (or 10,000) tokens?",
-    "en": "How many words are 1,000 (or 10,000) tokens?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://dev.to/jaggerblack5781/sms-otp-api-abuse-controls-for-saas-login-and-event-ticket-verification-5gii",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "SMS OTP API Abuse Controls for SaaS Login and Event Ticket Verification",
-    "en": "SMS OTP API Abuse Controls for SaaS Login and Event Ticket Verification"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://dev.to/florianblake3536/practical-react-nextjs-frontend-backend-error-tracking-api-choice-for-fintech-4pa5",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Practical React Next.js Frontend Backend Error Tracking API Choice for Fintech",
-    "en": "Practical React Next.js Frontend Backend Error Tracking API Choice for Fintech"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "12 years of the GitHub Security Bug Bounty program",
     "en": "12 years of the GitHub Security Bug Bounty program"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-08",
-    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Secure your repository in two minutes with gh secure",
-    "en": "Secure your repository in two minutes with gh secure"
   }
 ]
