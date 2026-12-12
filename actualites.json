@@ -1,43 +1,123 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "date": "2026-12-12",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "en": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    "fr": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "en": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "date": "2026-12-12",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "en": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers"
+    "fr": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "en": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "date": "2026-12-12",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "en": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
+    "fr": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "en": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-12-12",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "en": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "src": "The Hacker News",
+    "date": "2026-12-12",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "en": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
+    "fr": "EVE Online data breach exposes players' real-world identities",
+    "en": "EVE Online data breach exposes players' real-world identities"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-12",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "en": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-12",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "en": "Mobile Apps Are on the Front Line of Financial Cybercrime"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-12",
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+    "en": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-12",
+    "url": "https://dev.to/eliovermeer/zugferd-xrechnung-im-browser-offnen-und-prufen-browser-viewer-vs-pdf24-quba-kosit-verapdf-3l6h",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "ZUGFeRD & XRechnung im Browser öffnen und prüfen: Browser-Viewer vs. PDF24 & Quba (KoSIT + veraPDF)",
+    "en": "ZUGFeRD & XRechnung im Browser öffnen und prüfen: Browser-Viewer vs. PDF24 & Quba (KoSIT + veraPDF)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-12",
+    "url": "https://dev.to/veristria/why-microsoft-365-safelinks-and-proofpoint-detonate-your-cold-email-links-and-the-plain-text-fix-404d",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Why Microsoft 365 SafeLinks and Proofpoint Detonate Your Cold Email Links (And the Plain-Text Fix)",
+    "en": "Why Microsoft 365 SafeLinks and Proofpoint Detonate Your Cold Email Links (And the Plain-Text Fix)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-12",
+    "url": "https://dev.to/katherinewestbrook/cve-2026-141111-and-the-memory-safety-boundary-in-netscaler-5b8c",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "CVE-2026-141111 and the Memory Safety Boundary in NetScaler",
+    "en": "CVE-2026-141111 and the Memory Safety Boundary in NetScaler"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-12-12",
+    "url": "https://dev.to/rin_numa_0ce8d20c0b9ecb01/five-drops-zero-servers-what-chasing-a-free-nat-vps-taught-me-about-one-minute-windows-1a4e",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Five drops, zero servers: what chasing a free NAT VPS taught me about one-minute windows",
+    "en": "Five drops, zero servers: what chasing a free NAT VPS taught me about one-minute windows"
   },
   {
     "theme": "cyber",
@@ -48,36 +128,6 @@
     "credit": null,
     "fr": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "en": "Ryanair data breach at payment provider impacts 500,000 passengers"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-    "en": "Logitech Harmony cloud outage leaves TV remotes unusable for days"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Czech government shuts down IT systems to contain cyberattack",
-    "en": "Czech government shuts down IT systems to contain cyberattack"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-11",
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Unpatched critical orjson Python library flaws allow code execution",
-    "en": "Unpatched critical orjson Python library flaws allow code execution"
   },
   {
     "theme": "cyber",
@@ -108,56 +158,6 @@
     "credit": null,
     "fr": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
     "en": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-    "en": "GitHub Confirms Customer Data Stolen in May Cyberattack"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-11",
-    "url": "https://dev.to/octastrand/how-i-built-a-multi-agent-cockpit-with-step-by-step-thought-traces-and-50-language-localization-5c84",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How I Built a Multi-Agent Cockpit with Step-by-Step Thought Traces and 50-Language Localization",
-    "en": "How I Built a Multi-Agent Cockpit with Step-by-Step Thought Traces and 50-Language Localization"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-11",
-    "url": "https://dev.to/princejwesley/a-small-files-workload-with-git-clone-34ke",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "A small-files workload with git clone",
-    "en": "A small-files workload with git clone"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-11",
-    "url": "https://dev.to/metexxoo/how-we-built-a-100100-pagespeed-wordpress-resource-directory-theme-open-source-gplv2-37mc",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How We Built a 100/100 PageSpeed WordPress Resource Directory Theme (Open-Source GPLv2+)",
-    "en": "How We Built a 100/100 PageSpeed WordPress Resource Directory Theme (Open-Source GPLv2+)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-11",
-    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/a-404-can-leave-a-question-open-2d8h",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "A 404 Can Leave a Question Open",
-    "en": "A 404 Can Leave a Question Open"
   },
   {
     "theme": "cyber",
