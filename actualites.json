@@ -1,6 +1,66 @@
 [
   {
     "theme": "cyber",
+    "date": "2026-12-13",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "en": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-13",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "en": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-13",
+    "url": "https://dev.to/sarthak_bhardwaj_05aba55d/serdedefault-covers-a-missing-field-not-a-null-one-one-streamed-tool-call-chunk-ended-a-goose-37jj",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "serde(default) covers a missing field, not a null one. One streamed tool-call chunk ended a Goose turn on that difference.",
+    "en": "serde(default) covers a missing field, not a null one. One streamed tool-call chunk ended a Goose turn on that difference."
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-13",
+    "url": "https://dev.to/embeddskills_50e419edd868/bare-metal-programming-vs-an-rtos-when-and-why-to-use-each-13ck",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Bare-metal programming vs an RTOS: when and why to use each",
+    "en": "Bare-metal programming vs an RTOS: when and why to use each"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-13",
+    "url": "https://dev.to/aws-builders/aws-reinvent-recap-de-accesibilidad-4cbe",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "AWS re:Invent: ReCap de accesibilidad",
+    "en": "AWS re:Invent: ReCap de accesibilidad"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-13",
+    "url": "https://dev.to/ryan2027/your-agent-does-not-need-eyes-agent-desktop-reads-the-accessibility-tree-instead-of-screenshots-16h5",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots",
+    "en": "Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots"
+  },
+  {
+    "theme": "cyber",
     "date": "2026-12-12",
     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
     "src": "The Hacker News",
@@ -28,16 +88,6 @@
     "credit": null,
     "fr": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
     "en": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-12",
-    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "en": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
   },
   {
     "theme": "cyber",
@@ -78,56 +128,6 @@
     "credit": null,
     "fr": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
     "en": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-12",
-    "url": "https://dev.to/eliovermeer/zugferd-xrechnung-im-browser-offnen-und-prufen-browser-viewer-vs-pdf24-quba-kosit-verapdf-3l6h",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "ZUGFeRD & XRechnung im Browser öffnen und prüfen: Browser-Viewer vs. PDF24 & Quba (KoSIT + veraPDF)",
-    "en": "ZUGFeRD & XRechnung im Browser öffnen und prüfen: Browser-Viewer vs. PDF24 & Quba (KoSIT + veraPDF)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-12",
-    "url": "https://dev.to/veristria/why-microsoft-365-safelinks-and-proofpoint-detonate-your-cold-email-links-and-the-plain-text-fix-404d",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Why Microsoft 365 SafeLinks and Proofpoint Detonate Your Cold Email Links (And the Plain-Text Fix)",
-    "en": "Why Microsoft 365 SafeLinks and Proofpoint Detonate Your Cold Email Links (And the Plain-Text Fix)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-12",
-    "url": "https://dev.to/katherinewestbrook/cve-2026-141111-and-the-memory-safety-boundary-in-netscaler-5b8c",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "CVE-2026-141111 and the Memory Safety Boundary in NetScaler",
-    "en": "CVE-2026-141111 and the Memory Safety Boundary in NetScaler"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-12",
-    "url": "https://dev.to/rin_numa_0ce8d20c0b9ecb01/five-drops-zero-servers-what-chasing-a-free-nat-vps-taught-me-about-one-minute-windows-1a4e",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Five drops, zero servers: what chasing a free NAT VPS taught me about one-minute windows",
-    "en": "Five drops, zero servers: what chasing a free NAT VPS taught me about one-minute windows"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Ryanair data breach at payment provider impacts 500,000 passengers",
-    "en": "Ryanair data breach at payment provider impacts 500,000 passengers"
   },
   {
     "theme": "cyber",
