@@ -1,163 +1,163 @@
 [
   {
-    "theme": "cyber",
-    "date": "2026-12-13",
-    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "en": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-13",
-    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-    "en": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
-  },
-  {
     "theme": "prog",
-    "date": "2026-12-13",
-    "url": "https://dev.to/sarthak_bhardwaj_05aba55d/serdedefault-covers-a-missing-field-not-a-null-one-one-streamed-tool-call-chunk-ended-a-goose-37jj",
+    "date": "2026-12-15",
+    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/stale-at-372-seconds-healthy-at-94-the-bound-is-not-the-deadline-when-the-next-poll-is-due-237g",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "serde(default) covers a missing field, not a null one. One streamed tool-call chunk ended a Goose turn on that difference.",
-    "en": "serde(default) covers a missing field, not a null one. One streamed tool-call chunk ended a Goose turn on that difference."
+    "fr": "Stale at 372 seconds, healthy at 94%: the bound is not the deadline when the next poll is due",
+    "en": "Stale at 372 seconds, healthy at 94%: the bound is not the deadline when the next poll is due"
   },
   {
     "theme": "prog",
-    "date": "2026-12-13",
-    "url": "https://dev.to/embeddskills_50e419edd868/bare-metal-programming-vs-an-rtos-when-and-why-to-use-each-13ck",
+    "date": "2026-12-15",
+    "url": "https://dev.to/stark_zhuang_df5076f35c68/reportlab-fixes-unbounded-numeric-evaluation-and-strengthens-a-legacy-pdf-encryption-default-33b2",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Bare-metal programming vs an RTOS: when and why to use each",
-    "en": "Bare-metal programming vs an RTOS: when and why to use each"
+    "fr": "ReportLab fixes unbounded numeric evaluation and strengthens a legacy PDF encryption default",
+    "en": "ReportLab fixes unbounded numeric evaluation and strengthens a legacy PDF encryption default"
   },
   {
     "theme": "prog",
-    "date": "2026-12-13",
-    "url": "https://dev.to/aws-builders/aws-reinvent-recap-de-accesibilidad-4cbe",
+    "date": "2026-12-15",
+    "url": "https://dev.to/worktoolkitlab/ai-meeting-notes-and-research-a-review-workflow-for-office-teams-50gi",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "AWS re:Invent: ReCap de accesibilidad",
-    "en": "AWS re:Invent: ReCap de accesibilidad"
+    "fr": "AI Meeting Notes and Research: A Review Workflow for Office Teams",
+    "en": "AI Meeting Notes and Research: A Review Workflow for Office Teams"
   },
   {
     "theme": "prog",
-    "date": "2026-12-13",
-    "url": "https://dev.to/ryan2027/your-agent-does-not-need-eyes-agent-desktop-reads-the-accessibility-tree-instead-of-screenshots-16h5",
+    "date": "2026-12-15",
+    "url": "https://dev.to/stratumpraxis/3-deposits-no-invoice-the-20-minute-reconciliation-that-finds-money-you-already-earned-4k3e",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots",
-    "en": "Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots"
+    "fr": "3 Deposits, No Invoice: The 20-Minute Reconciliation That Finds Money You Already Earned",
+    "en": "3 Deposits, No Invoice: The 20-Minute Reconciliation That Finds Money You Already Earned"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "date": "2026-12-14",
+    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-    "en": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps"
+    "fr": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "en": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "date": "2026-12-14",
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "en": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+    "fr": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "en": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "date": "2026-12-14",
+    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "en": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+    "fr": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "en": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-    "src": "BleepingComputer",
+    "date": "2026-12-14",
+    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "EVE Online data breach exposes players' real-world identities",
-    "en": "EVE Online data breach exposes players' real-world identities"
+    "fr": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "en": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "date": "2026-12-14",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-    "en": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+    "fr": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "en": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-12",
-    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "date": "2026-12-14",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "en": "Mobile Apps Are on the Front Line of Financial Cybercrime"
+    "fr": "Official Windows Mailbird installer compromised to push malware",
+    "en": "Official Windows Mailbird installer compromised to push malware"
   },
   {
     "theme": "prog",
-    "date": "2026-12-12",
-    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-    "src": "SecurityWeek",
+    "date": "2026-12-14",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-    "en": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million"
+    "fr": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "en": "Critical Python fastcore flaw unpatched 5 months after disclosure"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-    "src": "SecurityWeek",
+    "date": "2026-12-14",
+    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-    "en": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban"
+    "fr": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "en": "Akira ransomware disrupted in global takedown of 300 servers, domains"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "date": "2026-12-14",
+    "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-    "en": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?"
+    "fr": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+    "en": "Suspected Kazu Ransomware Operator Arrested in Morocco"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-11",
-    "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+    "date": "2026-12-14",
+    "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-    "en": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption"
+    "fr": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+    "en": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-14",
+    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Critical Vite Vulnerability Exploited Before CVE Publication",
+    "en": "Critical Vite Vulnerability Exploited Before CVE Publication"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-14",
+    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+    "en": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks"
   },
   {
     "theme": "cyber",
