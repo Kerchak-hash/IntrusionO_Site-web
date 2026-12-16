@@ -1,123 +1,163 @@
 [
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-16",
-    "url": "https://dev.to/alifar/anthropic-finds-faster-productivity-growth-in-ai-exposed-us-industries-with-limits-on-causation-4pfi",
-    "src": "DEV Community",
+    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation",
-    "en": "Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation"
+    "fr": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+    "en": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+    "en": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Rebuild the planet",
+    "en": "Rebuild the planet"
   },
   {
     "theme": "prog",
     "date": "2026-12-16",
-    "url": "https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p",
-    "src": "DEV Community",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "How to Reconcile Parking Records After a Network Outage",
-    "en": "How to Reconcile Parking Records After a Network Outage"
+    "fr": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "en": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-16",
-    "url": "https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Find the PID of a Running Command with ps",
-    "en": "Find the PID of a Running Command with ps"
+    "fr": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "en": "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "en": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "en": "Webinar: How browser-based attacks bypass traditional security defenses"
   },
   {
     "theme": "maint",
     "date": "2026-12-16",
-    "url": "https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft fixes Windows Hello issues caused by December updates",
+    "en": "Microsoft fixes Windows Hello issues caused by December updates"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "en": "Recently Patched FortiWeb Vulnerability Comes Under Attack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+    "en": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+    "en": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-16",
+    "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Trend Micro Hacked via NemesIIS Vulnerability",
+    "en": "Trend Micro Hacked via NemesIIS Vulnerability"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-16",
+    "url": "https://dev.to/hl_93140715eed7c83a782f/how-we-sandboxed-550-open-source-browser-games-without-allow-same-origin-472n",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Sharing your second monitor? Check what its taskbar shows first (Windows 11)",
-    "en": "Sharing your second monitor? Check what its taskbar shows first (Windows 11)"
+    "fr": "How We Sandboxed 550+ Open-Source Browser Games Without allow-same-origin",
+    "en": "How We Sandboxed 550+ Open-Source Browser Games Without allow-same-origin"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-16",
+    "url": "https://dev.to/onzie_b_bc9bd0a723d9950c2/shopify-webhook-hmac-sha256-verification-in-python-nodejs-4393",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Shopify Webhook HMAC-SHA256 Verification in Python & Node.js",
+    "en": "Shopify Webhook HMAC-SHA256 Verification in Python & Node.js"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-16",
+    "url": "https://dev.to/onzie_b_bc9bd0a723d9950c2/how-to-fix-stripe-webhook-signature-verification-failed-in-fastapi-nextjs-58pm",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How to Fix 'Stripe Webhook Signature Verification Failed' in FastAPI & Next.js",
+    "en": "How to Fix 'Stripe Webhook Signature Verification Failed' in FastAPI & Next.js"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "src": "The Hacker News",
+    "date": "2026-12-16",
+    "url": "https://dev.to/michaelbutak/when-security-matters-more-than-uptime-a-lesson-in-technology-leadership-dln",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "en": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-    "en": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-    "en": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-    "en": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-    "en": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "en": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "en": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-15",
-    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Trend Micro discloses data breach after NemesIIS attacks",
-    "en": "Trend Micro discloses data breach after NemesIIS attacks"
+    "fr": "When Security Matters More Than Uptime: A Lesson in Technology Leadership",
+    "en": "When Security Matters More Than Uptime: A Lesson in Technology Leadership"
   },
   {
     "theme": "prog",
