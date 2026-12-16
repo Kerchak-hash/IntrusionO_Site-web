@@ -1,163 +1,133 @@
 [
   {
     "theme": "prog",
-    "date": "2026-12-15",
-    "url": "https://dev.to/ilya_mozerov_867dbdd91feb/stale-at-372-seconds-healthy-at-94-the-bound-is-not-the-deadline-when-the-next-poll-is-due-237g",
+    "date": "2026-12-16",
+    "url": "https://dev.to/alifar/anthropic-finds-faster-productivity-growth-in-ai-exposed-us-industries-with-limits-on-causation-4pfi",
     "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Stale at 372 seconds, healthy at 94%: the bound is not the deadline when the next poll is due",
-    "en": "Stale at 372 seconds, healthy at 94%: the bound is not the deadline when the next poll is due"
+    "fr": "Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation",
+    "en": "Anthropic Finds Faster Productivity Growth in AI-Exposed US Industries, With Limits on Causation"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-16",
+    "url": "https://dev.to/fastbee_f2f02dbd9fa604d19/how-to-reconcile-parking-records-after-a-network-outage-437p",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How to Reconcile Parking Records After a Network Outage",
+    "en": "How to Reconcile Parking Records After a Network Outage"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-16",
+    "url": "https://dev.to/labex/find-the-pid-of-a-running-command-with-ps-497i",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Find the PID of a Running Command with ps",
+    "en": "Find the PID of a Running Command with ps"
+  },
+  {
+    "theme": "maint",
+    "date": "2026-12-16",
+    "url": "https://dev.to/madobecraft/sharing-your-second-monitor-check-what-its-taskbar-shows-first-windows-11-3fgm",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Sharing your second monitor? Check what its taskbar shows first (Windows 11)",
+    "en": "Sharing your second monitor? Check what its taskbar shows first (Windows 11)"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "en": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "en": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "en": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "en": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "en": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "en": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "en": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-15",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Trend Micro discloses data breach after NemesIIS attacks",
+    "en": "Trend Micro discloses data breach after NemesIIS attacks"
   },
   {
     "theme": "prog",
     "date": "2026-12-15",
-    "url": "https://dev.to/stark_zhuang_df5076f35c68/reportlab-fixes-unbounded-numeric-evaluation-and-strengthens-a-legacy-pdf-encryption-default-33b2",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "ReportLab fixes unbounded numeric evaluation and strengthens a legacy PDF encryption default",
-    "en": "ReportLab fixes unbounded numeric evaluation and strengthens a legacy PDF encryption default"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-15",
-    "url": "https://dev.to/worktoolkitlab/ai-meeting-notes-and-research-a-review-workflow-for-office-teams-50gi",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "AI Meeting Notes and Research: A Review Workflow for Office Teams",
-    "en": "AI Meeting Notes and Research: A Review Workflow for Office Teams"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-15",
-    "url": "https://dev.to/stratumpraxis/3-deposits-no-invoice-the-20-minute-reconciliation-that-finds-money-you-already-earned-4k3e",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "3 Deposits, No Invoice: The 20-Minute Reconciliation That Finds Money You Already Earned",
-    "en": "3 Deposits, No Invoice: The 20-Minute Reconciliation That Finds Money You Already Earned"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "en": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "en": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-    "en": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-    "en": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "en": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Official Windows Mailbird installer compromised to push malware",
-    "en": "Official Windows Mailbird installer compromised to push malware"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-14",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-    "en": "Critical Python fastcore flaw unpatched 5 months after disclosure"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-    "en": "Akira ransomware disrupted in global takedown of 300 servers, domains"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-    "en": "Suspected Kazu Ransomware Operator Arrested in Morocco"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-    "en": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Critical Vite Vulnerability Exploited Before CVE Publication",
-    "en": "Critical Vite Vulnerability Exploited Before CVE Publication"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-14",
-    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-    "en": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks"
+    "fr": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "en": "How GitHub Copilot Fusion can save energy on coding agent tasks"
   },
   {
     "theme": "cyber",
@@ -188,15 +158,5 @@
     "credit": null,
     "fr": "Creative coding from algoraves to quantum computing",
     "en": "Creative coding from algoraves to quantum computing"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-09",
-    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "12 years of the GitHub Security Bug Bounty program",
-    "en": "12 years of the GitHub Security Bug Bounty program"
   }
 ]
