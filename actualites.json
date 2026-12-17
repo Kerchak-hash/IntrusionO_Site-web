@@ -1,163 +1,173 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "date": "2026-12-17",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "en": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
+    "fr": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "en": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "en": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "en": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "en": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "en": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "en": "New GhostBroker Android malware uses 133 exploits to root devices"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "en": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "en": "Abbott Data Breach Reportedly Impacts 14.5 Million People"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "en": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-17",
+    "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "en": "Irregular Bags $200 Million at $1.5 Billion Valuation"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-17",
+    "url": "https://dev.to/swsgbl/an-automated-audit-graded-our-open-source-project-d-and-chatbots-started-quoting-it-46f8",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It",
+    "en": "An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-17",
+    "url": "https://dev.to/jian_hong_5afb8bc1ea45789/light-is-already-moving-data-in-ai-data-centers-day-1-of-5-on-the-ai-hardware-shift-547h",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Light is already moving data in AI data centers (Day 1 of 5 on the AI hardware shift)",
+    "en": "Light is already moving data in AI data centers (Day 1 of 5 on the AI hardware shift)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-17",
+    "url": "https://dev.to/zero_heartbeat_06a3625d7a/bind-every-signature-to-its-purpose-2ap9",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Bind every signature to its purpose",
+    "en": "Bind every signature to its purpose"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-17",
+    "url": "https://dev.to/superfunicular/globglob-found-3-camera-clips-and-pathglob-found-4-in-the-same-folder-pythons-two-globs-3e80",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "glob.glob Found 3 Camera Clips and Path.glob Found 4 in the Same Folder: Python's Two Globs Disagree About Dot-Files",
+    "en": "glob.glob Found 3 Camera Clips and Path.glob Found 4 in the Same Folder: Python's Two Globs Disagree About Dot-Files"
   },
   {
     "theme": "cyber",
     "date": "2026-12-16",
-    "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-    "en": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
+    "fr": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "en": "US Justice Department confirms cyberattack amid AI hacking wave"
   },
   {
     "theme": "cyber",
     "date": "2026-12-16",
-    "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Rebuild the planet",
-    "en": "Rebuild the planet"
+    "fr": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "en": "Luxury watchmaker OMEGA discloses data breach impacting customers"
   },
   {
     "theme": "prog",
     "date": "2026-12-16",
-    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "src": "The Hacker News",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "en": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "en": "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "en": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Webinar: How browser-based attacks bypass traditional security defenses",
-    "en": "Webinar: How browser-based attacks bypass traditional security defenses"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft fixes Windows Hello issues caused by December updates",
-    "en": "Microsoft fixes Windows Hello issues caused by December updates"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "en": "Recently Patched FortiWeb Vulnerability Comes Under Attack"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-    "en": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-    "en": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Trend Micro Hacked via NemesIIS Vulnerability",
-    "en": "Trend Micro Hacked via NemesIIS Vulnerability"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-16",
-    "url": "https://dev.to/hl_93140715eed7c83a782f/how-we-sandboxed-550-open-source-browser-games-without-allow-same-origin-472n",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How We Sandboxed 550+ Open-Source Browser Games Without allow-same-origin",
-    "en": "How We Sandboxed 550+ Open-Source Browser Games Without allow-same-origin"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-16",
-    "url": "https://dev.to/onzie_b_bc9bd0a723d9950c2/shopify-webhook-hmac-sha256-verification-in-python-nodejs-4393",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Shopify Webhook HMAC-SHA256 Verification in Python & Node.js",
-    "en": "Shopify Webhook HMAC-SHA256 Verification in Python & Node.js"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-16",
-    "url": "https://dev.to/onzie_b_bc9bd0a723d9950c2/how-to-fix-stripe-webhook-signature-verification-failed-in-fastapi-nextjs-58pm",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How to Fix 'Stripe Webhook Signature Verification Failed' in FastAPI & Next.js",
-    "en": "How to Fix 'Stripe Webhook Signature Verification Failed' in FastAPI & Next.js"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://dev.to/michaelbutak/when-security-matters-more-than-uptime-a-lesson-in-technology-leadership-dln",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "When Security Matters More Than Uptime: A Lesson in Technology Leadership",
-    "en": "When Security Matters More Than Uptime: A Lesson in Technology Leadership"
+    "fr": "How to use evals to make GitHub Copilot more effective",
+    "en": "How to use evals to make GitHub Copilot more effective"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "GitHub availability report: November 2026",
     "en": "GitHub availability report: November 2026"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-09",
-    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Creative coding from algoraves to quantum computing",
-    "en": "Creative coding from algoraves to quantum computing"
   }
 ]
