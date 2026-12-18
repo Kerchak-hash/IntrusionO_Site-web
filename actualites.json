@@ -1,163 +1,173 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "date": "2026-12-18",
+    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "en": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17"
+    "fr": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+    "en": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "date": "2026-12-18",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "en": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs"
+    "fr": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "en": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "date": "2026-12-18",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "en": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing"
+    "fr": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+    "en": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "date": "2026-12-18",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "en": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools"
+    "fr": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "en": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "date": "2026-12-18",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "en": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks"
+    "fr": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "en": "New Barracuda ESG vulnerability exploited in zero-day attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "date": "2026-12-18",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New GhostBroker Android malware uses 133 exploits to root devices",
-    "en": "New GhostBroker Android malware uses 133 exploits to root devices"
+    "fr": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "en": "Deloitte data breach exposed info of nearly 390,000 employees"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-    "src": "SecurityWeek",
+    "date": "2026-12-18",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-    "en": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability"
+    "fr": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "en": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-    "src": "SecurityWeek",
+    "date": "2026-12-18",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-    "en": "Abbott Data Breach Reportedly Impacts 14.5 Million People"
+    "fr": "1Password links November security breach to fake job interview",
+    "en": "1Password links November security breach to fake job interview"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "date": "2026-12-18",
+    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-    "en": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks"
+    "fr": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "en": "Critical Ping Identity Vulnerability Exploited in Attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-17",
-    "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "date": "2026-12-18",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-    "en": "Irregular Bags $200 Million at $1.5 Billion Valuation"
+    "fr": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "en": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-18",
+    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+    "en": "Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-18",
+    "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+    "en": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-18",
+    "url": "https://dev.to/flyrain/why-raw-chatgpt-hallucinates-chinese-bazi-birth-charts-and-how-deterministic-true-solar-time-2543",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Why Raw ChatGPT Hallucinates Chinese BaZi Birth Charts — And How Deterministic True Solar Time Engines Fix It",
+    "en": "Why Raw ChatGPT Hallucinates Chinese BaZi Birth Charts — And How Deterministic True Solar Time Engines Fix It"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-18",
+    "url": "https://dev.to/skillhey/how-to-remove-image-backgrounds-locally-in-your-browser-no-uploads-l4a",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How to Remove Image Backgrounds Locally in Your Browser (No Uploads)",
+    "en": "How to Remove Image Backgrounds Locally in Your Browser (No Uploads)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-18",
+    "url": "https://dev.to/raul_elorcha/dont-guess-verify-i-built-beacon-pro-to-stop-scams-3a7",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Don't Guess. Verify: I Built Beacon Pro to Stop Scams",
+    "en": "Don't Guess. Verify: I Built Beacon Pro to Stop Scams"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-18",
+    "url": "https://dev.to/thinkstak/ctrader-open-api-guide-for-developers-connection-oauth-and-orders-307o",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "cTrader Open API Guide for Developers: Connection, OAuth and Orders",
+    "en": "cTrader Open API Guide for Developers: Connection, OAuth and Orders"
   },
   {
     "theme": "prog",
     "date": "2026-12-17",
-    "url": "https://dev.to/swsgbl/an-automated-audit-graded-our-open-source-project-d-and-chatbots-started-quoting-it-46f8",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It",
-    "en": "An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-17",
-    "url": "https://dev.to/jian_hong_5afb8bc1ea45789/light-is-already-moving-data-in-ai-data-centers-day-1-of-5-on-the-ai-hardware-shift-547h",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Light is already moving data in AI data centers (Day 1 of 5 on the AI hardware shift)",
-    "en": "Light is already moving data in AI data centers (Day 1 of 5 on the AI hardware shift)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-17",
-    "url": "https://dev.to/zero_heartbeat_06a3625d7a/bind-every-signature-to-its-purpose-2ap9",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Bind every signature to its purpose",
-    "en": "Bind every signature to its purpose"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-17",
-    "url": "https://dev.to/superfunicular/globglob-found-3-camera-clips-and-pathglob-found-4-in-the-same-folder-pythons-two-globs-3e80",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "glob.glob Found 3 Camera Clips and Path.glob Found 4 in the Same Folder: Python's Two Globs Disagree About Dot-Files",
-    "en": "glob.glob Found 3 Camera Clips and Path.glob Found 4 in the Same Folder: Python's Two Globs Disagree About Dot-Files"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "en": "US Justice Department confirms cyberattack amid AI hacking wave"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-16",
-    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-    "en": "Luxury watchmaker OMEGA discloses data breach impacting customers"
+    "fr": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "Update on the May 2026 GitHub security incident",
     "en": "Update on the May 2026 GitHub security incident"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-10",
-    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "GitHub availability report: November 2026",
-    "en": "GitHub availability report: November 2026"
   }
 ]
