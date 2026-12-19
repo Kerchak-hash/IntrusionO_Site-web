@@ -1,163 +1,173 @@
 [
   {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "theme": "maint",
+    "date": "2026-12-19",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-    "en": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0"
+    "fr": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "en": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "date": "2026-12-19",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-    "en": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
+    "fr": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "en": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "date": "2026-12-19",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-    "en": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
+    "fr": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "en": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-19",
+    "url": "https://dev.to/mohamedfares/choosing-the-right-template-category-utility-vs-marketing-in-practice-4fph",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Choosing the right template category: utility vs marketing in practice",
+    "en": "Choosing the right template category: utility vs marketing in practice"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-19",
+    "url": "https://dev.to/after50agents/script-vs-transcript-a-checklist-to-catch-missed-lines-and-wording-drift-before-you-record-or-edit-2ijk",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Script vs. Transcript: A Checklist to Catch Missed Lines and Wording Drift Before You Record or Edit",
+    "en": "Script vs. Transcript: A Checklist to Catch Missed Lines and Wording Drift Before You Record or Edit"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-19",
+    "url": "https://dev.to/iamsafiullah/a-30-minute-local-seo-audit-you-can-run-on-any-uae-business-website-51be",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "A 30-minute local SEO audit you can run on any UAE business website",
+    "en": "A 30-minute local SEO audit you can run on any UAE business website"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-19",
+    "url": "https://dev.to/infinitewardle/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest-l50",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest",
+    "en": "Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "en": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks"
+    "fr": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "en": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "en": "New Barracuda ESG vulnerability exploited in zero-day attacks"
+    "fr": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "en": "Quest Diagnostics breach exposes health data of 2.45 million patients"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Deloitte data breach exposed info of nearly 390,000 employees",
-    "en": "Deloitte data breach exposed info of nearly 390,000 employees"
+    "fr": "FreshBooks takes accounting platform offline after security threat",
+    "en": "FreshBooks takes accounting platform offline after security threat"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "en": "SonicWall warns of critical SMA1000 flaw targeted in attacks"
+    "fr": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "en": "Polish energy giants hit by cyberattacks disrupting gas station sales"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "1Password links November security breach to fake job interview",
-    "en": "1Password links November security breach to fake job interview"
+    "fr": "Side-channel attack could leak 1Password vault data to any site",
+    "en": "Side-channel attack could leak 1Password vault data to any site"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Critical Ping Identity Vulnerability Exploited in Attacks",
-    "en": "Critical Ping Identity Vulnerability Exploited in Attacks"
+    "fr": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+    "en": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-    "en": "Second Anthropic-Found Drupal Flaw Comes Under Attack"
+    "fr": "Fake Job Interview Led to 1Password Data Breach",
+    "en": "Fake Job Interview Led to 1Password Data Breach"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-    "en": "Barracuda Warns of Third Exploited ESG Vulnerability Since November"
+    "fr": "Microsoft Security Scan Triggered Major Azure Outage",
+    "en": "Microsoft Security Scan Triggered Major Azure Outage"
   },
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+    "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-    "en": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks"
+    "fr": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+    "en": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks"
   },
   {
     "theme": "prog",
     "date": "2026-12-18",
-    "url": "https://dev.to/flyrain/why-raw-chatgpt-hallucinates-chinese-bazi-birth-charts-and-how-deterministic-true-solar-time-2543",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Why Raw ChatGPT Hallucinates Chinese BaZi Birth Charts — And How Deterministic True Solar Time Engines Fix It",
-    "en": "Why Raw ChatGPT Hallucinates Chinese BaZi Birth Charts — And How Deterministic True Solar Time Engines Fix It"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-18",
-    "url": "https://dev.to/skillhey/how-to-remove-image-backgrounds-locally-in-your-browser-no-uploads-l4a",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How to Remove Image Backgrounds Locally in Your Browser (No Uploads)",
-    "en": "How to Remove Image Backgrounds Locally in Your Browser (No Uploads)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-18",
-    "url": "https://dev.to/raul_elorcha/dont-guess-verify-i-built-beacon-pro-to-stop-scams-3a7",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Don't Guess. Verify: I Built Beacon Pro to Stop Scams",
-    "en": "Don't Guess. Verify: I Built Beacon Pro to Stop Scams"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-18",
-    "url": "https://dev.to/thinkstak/ctrader-open-api-guide-for-developers-connection-oauth-and-orders-307o",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "cTrader Open API Guide for Developers: Connection, OAuth and Orders",
-    "en": "cTrader Open API Guide for Developers: Connection, OAuth and Orders"
+    "fr": "Adding custom CodeQL queries to Code Scanning",
+    "en": "Adding custom CodeQL queries to Code Scanning"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "How GitHub Copilot Fusion can save energy on coding agent tasks",
     "en": "How GitHub Copilot Fusion can save energy on coding agent tasks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-10",
-    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Update on the May 2026 GitHub security incident",
-    "en": "Update on the May 2026 GitHub security incident"
   }
 ]
