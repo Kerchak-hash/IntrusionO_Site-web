@@ -1,5 +1,55 @@
 [
   {
+    "theme": "cyber",
+    "date": "2026-12-20",
+    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "en": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-20",
+    "url": "https://dev.to/penciltale/mixing-illustration-styles-is-why-your-website-looks-cheap-j7c",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Mixing Illustration Styles Is Why Your Website Looks Cheap",
+    "en": "Mixing Illustration Styles Is Why Your Website Looks Cheap"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-20",
+    "url": "https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉",
+    "en": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-20",
+    "url": "https://dev.to/kandz/building-a-type-safe-wedding-party-bar-shopping-list-generator-in-typescript-25a1",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Building a Type-Safe Wedding & Party Bar Shopping List Generator in TypeScript",
+    "en": "Building a Type-Safe Wedding & Party Bar Shopping List Generator in TypeScript"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-20",
+    "url": "https://dev.to/its-tahir/antigravity-said-individual-quota-reached-so-i-mapped-the-quota-for-every-plan-and-tested-agys-257b",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Antigravity said \"Individual quota reached\", so I mapped the quota for every plan and tested agy's /usage",
+    "en": "Antigravity said \"Individual quota reached\", so I mapped the quota for every plan and tested agy's /usage"
+  },
+  {
     "theme": "maint",
     "date": "2026-12-19",
     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -30,44 +80,44 @@
     "en": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-19",
-    "url": "https://dev.to/mohamedfares/choosing-the-right-template-category-utility-vs-marketing-in-practice-4fph",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Choosing the right template category: utility vs marketing in practice",
-    "en": "Choosing the right template category: utility vs marketing in practice"
+    "fr": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "en": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-19",
-    "url": "https://dev.to/after50agents/script-vs-transcript-a-checklist-to-catch-missed-lines-and-wording-drift-before-you-record-or-edit-2ijk",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Script vs. Transcript: A Checklist to Catch Missed Lines and Wording Drift Before You Record or Edit",
-    "en": "Script vs. Transcript: A Checklist to Catch Missed Lines and Wording Drift Before You Record or Edit"
+    "fr": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "en": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-19",
-    "url": "https://dev.to/iamsafiullah/a-30-minute-local-seo-audit-you-can-run-on-any-uae-business-website-51be",
-    "src": "DEV Community",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "A 30-minute local SEO audit you can run on any UAE business website",
-    "en": "A 30-minute local SEO audit you can run on any UAE business website"
+    "fr": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "en": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-19",
-    "url": "https://dev.to/infinitewardle/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest-l50",
-    "src": "DEV Community",
+    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest",
-    "en": "Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest"
+    "fr": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "en": "Russian Jailed in US for Role in ICS Hacking Spree"
   },
   {
     "theme": "cyber",
@@ -102,62 +152,12 @@
   {
     "theme": "cyber",
     "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-    "en": "Polish energy giants hit by cyberattacks disrupting gas station sales"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Side-channel attack could leak 1Password vault data to any site",
-    "en": "Side-channel attack could leak 1Password vault data to any site"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
     "fr": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
     "en": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Fake Job Interview Led to 1Password Data Breach",
-    "en": "Fake Job Interview Led to 1Password Data Breach"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft Security Scan Triggered Major Azure Outage",
-    "en": "Microsoft Security Scan Triggered Major Azure Outage"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-    "en": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks"
   },
   {
     "theme": "prog",
