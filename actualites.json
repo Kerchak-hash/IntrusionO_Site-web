@@ -1,163 +1,163 @@
 [
   {
-    "theme": "cyber",
-    "date": "2026-12-20",
-    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-    "en": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-20",
-    "url": "https://dev.to/penciltale/mixing-illustration-styles-is-why-your-website-looks-cheap-j7c",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Mixing Illustration Styles Is Why Your Website Looks Cheap",
-    "en": "Mixing Illustration Styles Is Why Your Website Looks Cheap"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-20",
-    "url": "https://dev.to/necoz/welcome-to-our-new-necoz-secret-home-52f1",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉",
-    "en": "Welcome to Our New Necoz Secret Home!! 🏠🐈🎉"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-20",
-    "url": "https://dev.to/kandz/building-a-type-safe-wedding-party-bar-shopping-list-generator-in-typescript-25a1",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Building a Type-Safe Wedding & Party Bar Shopping List Generator in TypeScript",
-    "en": "Building a Type-Safe Wedding & Party Bar Shopping List Generator in TypeScript"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-20",
-    "url": "https://dev.to/its-tahir/antigravity-said-individual-quota-reached-so-i-mapped-the-quota-for-every-plan-and-tested-agys-257b",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Antigravity said \"Individual quota reached\", so I mapped the quota for every plan and tested agy's /usage",
-    "en": "Antigravity said \"Individual quota reached\", so I mapped the quota for every plan and tested agy's /usage"
-  },
-  {
     "theme": "maint",
-    "date": "2026-12-19",
-    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "date": "2026-12-21",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-    "en": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
+    "fr": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "en": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "date": "2026-12-21",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "en": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+    "fr": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "en": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "date": "2026-12-21",
+    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "en": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
+    "fr": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "en": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "date": "2026-12-21",
+    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Your Post-Quantum Migration Needs Five Deadlines",
+    "en": "Your Post-Quantum Migration Needs Five Deadlines"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-21",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-    "en": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
+    "fr": "Nestlé data breach exposed information of 1 million accounts",
+    "en": "Nestlé data breach exposed information of 1 million accounts"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "date": "2026-12-21",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "en": "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+    "fr": "European railway operator Eurostar discloses data breach",
+    "en": "European railway operator Eurostar discloses data breach"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "date": "2026-12-21",
+    "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-    "en": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks"
+    "fr": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+    "en": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-19",
-    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "date": "2026-12-21",
+    "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Russian Jailed in US for Role in ICS Hacking Spree",
-    "en": "Russian Jailed in US for Role in ICS Hacking Spree"
+    "fr": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+    "en": "Max-Severity Vulnerabilities Patched in Apache Traffic Server"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "en": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "en": "Quest Diagnostics breach exposes health data of 2.45 million patients"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "FreshBooks takes accounting platform offline after security threat",
-    "en": "FreshBooks takes accounting platform offline after security threat"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-18",
-    "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "date": "2026-12-21",
+    "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-    "en": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft"
+    "fr": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+    "en": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-21",
+    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "en": "British Tax Agency Data Breach Impacts 8.5 Million"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-21",
+    "url": "https://dev.to/tejas_shinkar/advanced-user-and-group-administration-37im",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Advanced User and Group Administration",
+    "en": "Advanced User and Group Administration"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-21",
+    "url": "https://dev.to/benjohnson77/building-a-law-firm-knowledge-assistant-that-respects-matter-permissions-oc",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Building a Law Firm Knowledge Assistant That Respects Matter Permissions",
+    "en": "Building a Law Firm Knowledge Assistant That Respects Matter Permissions"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-21",
+    "url": "https://dev.to/paste_ready_engineer/is-there-anything-in-your-ai-built-app-that-you-never-typed-mine-had-books-i-never-added-1k9f",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Is there anything in your AI-built app that you never typed? Mine had books I never added",
+    "en": "Is there anything in your AI-built app that you never typed? Mine had books I never added"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-21",
+    "url": "https://dev.to/foreverseapp/build-a-custom-sillytavern-rpg-status-bar-regex-hud-with-zero-coding-browser-mobile-cnk",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Build a Custom SillyTavern RPG Status Bar & Regex HUD With Zero Coding (Browser + Mobile)",
+    "en": "Build a Custom SillyTavern RPG Status Bar & Regex HUD With Zero Coding (Browser + Mobile)"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-20",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "en": "Critical Keycloak flaw reportedly exploited to hijack accounts"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-20",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "en": "Hacker sentenced for Russian-backed attacks on U.S. energy sector"
   },
   {
     "theme": "prog",
