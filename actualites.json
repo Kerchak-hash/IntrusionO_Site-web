@@ -1,163 +1,183 @@
 [
   {
-    "theme": "maint",
-    "date": "2026-12-21",
-    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "theme": "cyber",
+    "date": "2026-12-22",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-    "en": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+    "fr": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "en": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "date": "2026-12-22",
+    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-    "en": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests"
+    "fr": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "en": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+    "date": "2026-12-22",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-    "en": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps"
+    "fr": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "en": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+    "date": "2026-12-22",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Your Post-Quantum Migration Needs Five Deadlines",
-    "en": "Your Post-Quantum Migration Needs Five Deadlines"
+    "fr": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "en": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "date": "2026-12-22",
+    "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Nestlé data breach exposed information of 1 million accounts",
-    "en": "Nestlé data breach exposed information of 1 million accounts"
+    "fr": "Archetyp dark web marketplace admin gets nine years in prison",
+    "en": "Archetyp dark web marketplace admin gets nine years in prison"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "date": "2026-12-22",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "European railway operator Eurostar discloses data breach",
-    "en": "European railway operator Eurostar discloses data breach"
+    "fr": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "en": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-    "src": "SecurityWeek",
+    "date": "2026-12-22",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-    "en": "Quest Diagnostics Data Breach Impacts 2.45 Million People"
+    "fr": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "en": "Apple patches MobileBackup zero-day flaw exploited in attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-    "src": "SecurityWeek",
+    "date": "2026-12-22",
+    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-    "en": "Max-Severity Vulnerabilities Patched in Apache Traffic Server"
+    "fr": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "en": "US charges ShinyHunters members with operating BreachForums hacker forum"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "date": "2026-12-22",
+    "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-    "en": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities"
+    "fr": "1 Million Email Addresses Exposed in Nestle Data Breach",
+    "en": "1 Million Email Addresses Exposed in Nestle Data Breach"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-21",
-    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "date": "2026-12-22",
+    "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "British Tax Agency Data Breach Impacts 8.5 Million",
-    "en": "British Tax Agency Data Breach Impacts 8.5 Million"
+    "fr": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+    "en": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-22",
+    "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+    "en": "US Charges Two Suspected ShinyHunters Hackers Held in France"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-22",
+    "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+    "en": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-22",
+    "url": "https://dev.to/shinagawa-web/with-turborepos-cache-tests-that-pass-in-pr-ci-fail-after-merge-2b8m",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "With Turborepo's cache, tests that pass in PR CI fail after merge",
+    "en": "With Turborepo's cache, tests that pass in PR CI fail after merge"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-22",
+    "url": "https://dev.to/bargan/when-ai-coding-agents-live-on-three-machines-where-does-the-work-run-35il",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "When AI Coding Agents Live on Three Machines, Where Does the Work Run?",
+    "en": "When AI Coding Agents Live on Three Machines, Where Does the Work Run?"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-22",
+    "url": "https://dev.to/bargan/claude-codes-new-code-mode-runs-javascript-are-your-guardrails-still-checking-the-right-thing-2n3e",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Claude Code's New Code Mode Runs JavaScript. Are Your Guardrails Still Checking the Right Thing?",
+    "en": "Claude Code's New Code Mode Runs JavaScript. Are Your Guardrails Still Checking the Right Thing?"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-22",
+    "url": "https://dev.to/board_it_b11ff7d58bf863f8/ludo-rules-explained-from-the-first-six-to-the-last-piece-home-92e",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Ludo rules explained from the first six to the last piece home",
+    "en": "Ludo rules explained from the first six to the last piece home"
   },
   {
     "theme": "prog",
     "date": "2026-12-21",
-    "url": "https://dev.to/tejas_shinkar/advanced-user-and-group-administration-37im",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Advanced User and Group Administration",
-    "en": "Advanced User and Group Administration"
+    "fr": "Highlights from Git 2.98",
+    "en": "Highlights from Git 2.98"
   },
   {
     "theme": "prog",
     "date": "2026-12-21",
-    "url": "https://dev.to/benjohnson77/building-a-law-firm-knowledge-assistant-that-respects-matter-permissions-oc",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Building a Law Firm Knowledge Assistant That Respects Matter Permissions",
-    "en": "Building a Law Firm Knowledge Assistant That Respects Matter Permissions"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-21",
-    "url": "https://dev.to/paste_ready_engineer/is-there-anything-in-your-ai-built-app-that-you-never-typed-mine-had-books-i-never-added-1k9f",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Is there anything in your AI-built app that you never typed? Mine had books I never added",
-    "en": "Is there anything in your AI-built app that you never typed? Mine had books I never added"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-21",
-    "url": "https://dev.to/foreverseapp/build-a-custom-sillytavern-rpg-status-bar-regex-hud-with-zero-coding-browser-mobile-cnk",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Build a Custom SillyTavern RPG Status Bar & Regex HUD With Zero Coding (Browser + Mobile)",
-    "en": "Build a Custom SillyTavern RPG Status Bar & Regex HUD With Zero Coding (Browser + Mobile)"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-20",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-    "en": "Critical Keycloak flaw reportedly exploited to hijack accounts"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-20",
-    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-    "en": "Hacker sentenced for Russian-backed attacks on U.S. energy sector"
+    "fr": "These are the Copilot skills GitHub employees use every day",
+    "en": "These are the Copilot skills GitHub employees use every day"
   },
   {
     "theme": "prog",
@@ -178,25 +198,5 @@
     "credit": null,
     "fr": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
     "en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-16",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "How to use evals to make GitHub Copilot more effective",
-    "en": "How to use evals to make GitHub Copilot more effective"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-15",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "en": "How GitHub Copilot Fusion can save energy on coding agent tasks"
   }
 ]
