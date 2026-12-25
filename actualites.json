@@ -1,43 +1,113 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "date": "2026-12-25",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-    "en": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "en": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+    "fr": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "en": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
   },
   {
     "theme": "maint",
-    "date": "2026-12-24",
-    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "date": "2026-12-25",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-    "en": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
+    "fr": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "en": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-25",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "en": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-25",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "en": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-25",
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "en": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-25",
+    "url": "https://dev.to/sreya_e_p/protect-post-quantum-keys-with-an-hsm-pkcs11-2j29",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Protect Post-Quantum Keys With an HSM (PKCS#11)",
+    "en": "Protect Post-Quantum Keys With an HSM (PKCS#11)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-25",
+    "url": "https://dev.to/krishna_y/fednow-cross-border-payments-spring-boot-gateway-guide-2h47",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "FedNow Cross-Border Payments: Spring Boot Gateway Guide",
+    "en": "FedNow Cross-Border Payments: Spring Boot Gateway Guide"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-25",
+    "url": "https://dev.to/tarleaks/payroll-went-up-by-5900-can-you-explain-it-in-one-minute-the-payroll-bridge-worked-1aaa",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Payroll went up by 5,900. Can you explain it in one minute? The payroll bridge, worked",
+    "en": "Payroll went up by 5,900. Can you explain it in one minute? The payroll bridge, worked"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-25",
+    "url": "https://dev.to/zubair933/dynamic-tool-filtering-sending-8-tools-instead-of-80-to-prevent-hallucinations-4mca",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Dynamic Tool Filtering: Sending 8 Tools Instead of 80 to Prevent Hallucinations",
+    "en": "Dynamic Tool Filtering: Sending 8 Tools Instead of 80 to Prevent Hallucinations"
   },
   {
     "theme": "cyber",
     "date": "2026-12-24",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "en": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+    "fr": "Singapore healthcare data breach impacts 1.1 million people",
+    "en": "Singapore healthcare data breach impacts 1.1 million people"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-24",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "en": "KFC Japan warns of data breach affecting up to 17.45 million customers"
   },
   {
     "theme": "cyber",
@@ -58,16 +128,6 @@
     "credit": null,
     "fr": "Microsoft shares mitigations for unpatched Windows SMB flaw",
     "en": "Microsoft shares mitigations for unpatched Windows SMB flaw"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "MongoDB warns of critical flaw enabling admin password resets",
-    "en": "MongoDB warns of critical flaw enabling admin password resets"
   },
   {
     "theme": "cyber",
@@ -98,66 +158,6 @@
     "credit": null,
     "fr": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
     "en": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-    "en": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-24",
-    "url": "https://dev.to/chongqi/can-compact-log-summaries-help-claude-use-context-more-efficiently-8o9",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Can compact log summaries help Claude use context more efficiently?",
-    "en": "Can compact log summaries help Claude use context more efficiently?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-24",
-    "url": "https://dev.to/komugipapa/can-a-small-shop-afford-ai-video-pricing-out-seedance-26-on-japans-genasai-2p42",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Can a Small Shop Afford AI Video? Pricing Out Seedance 2.6 on Japan's genas.ai",
-    "en": "Can a Small Shop Afford AI Video? Pricing Out Seedance 2.6 on Japan's genas.ai"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-24",
-    "url": "https://dev.to/carresed/esp32-adc2-stops-working-when-wi-fi-is-on-which-pins-to-use-and-how-to-calibrate-the-adc-491a",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "ESP32 ADC2 Stops Working When Wi-Fi Is On: Which Pins to Use and How to Calibrate the ADC",
-    "en": "ESP32 ADC2 Stops Working When Wi-Fi Is On: Which Pins to Use and How to Calibrate the ADC"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-24",
-    "url": "https://dev.to/carresed/from-arduino-prototype-to-production-firmware-what-changes-and-what-it-costs-you-3ai8",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "From Arduino Prototype to Production Firmware: What Changes and What It Costs You",
-    "en": "From Arduino Prototype to Production Firmware: What Changes and What It Costs You"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-23",
-    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Casio says Yotpo breach exposed 1.35 million customer records",
-    "en": "Casio says Yotpo breach exposed 1.35 million customer records"
   },
   {
     "theme": "prog",
