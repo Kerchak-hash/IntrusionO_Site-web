@@ -1,43 +1,93 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-25",
-    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "date": "2026-12-26",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "en": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
+    "fr": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "en": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-26",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "en": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-26",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "en": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-26",
+    "url": "https://dev.to/alfazreviews/fixing-canonicals-redirects-and-sitemaps-in-headless-wordpress-nextjs-15-3mmm",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15",
+    "en": "Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-26",
+    "url": "https://dev.to/vinay_5ef5435fcc23ccb8991/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexagonal-pocket-bug-and-real-731",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery",
+    "en": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-26",
+    "url": "https://dev.to/yaregalago/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads-transparency-center-no-login-1769",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)",
+    "en": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-26",
+    "url": "https://dev.to/balakumaran2112/how-to-containerize-a-mern-stack-application-for-production-using-docker-4c72",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "How to Containerize a MERN Stack Application for Production Using Docker",
+    "en": "How to Containerize a MERN Stack Application for Production Using Docker"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-25",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "en": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
   },
   {
     "theme": "maint",
     "date": "2026-12-25",
-    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-    "src": "The Hacker News",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-    "en": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-25",
-    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "en": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-25",
-    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "en": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+    "fr": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "en": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
   },
   {
     "theme": "cyber",
@@ -48,46 +98,6 @@
     "credit": null,
     "fr": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "en": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-25",
-    "url": "https://dev.to/sreya_e_p/protect-post-quantum-keys-with-an-hsm-pkcs11-2j29",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Protect Post-Quantum Keys With an HSM (PKCS#11)",
-    "en": "Protect Post-Quantum Keys With an HSM (PKCS#11)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-25",
-    "url": "https://dev.to/krishna_y/fednow-cross-border-payments-spring-boot-gateway-guide-2h47",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "FedNow Cross-Border Payments: Spring Boot Gateway Guide",
-    "en": "FedNow Cross-Border Payments: Spring Boot Gateway Guide"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-25",
-    "url": "https://dev.to/tarleaks/payroll-went-up-by-5900-can-you-explain-it-in-one-minute-the-payroll-bridge-worked-1aaa",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Payroll went up by 5,900. Can you explain it in one minute? The payroll bridge, worked",
-    "en": "Payroll went up by 5,900. Can you explain it in one minute? The payroll bridge, worked"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-25",
-    "url": "https://dev.to/zubair933/dynamic-tool-filtering-sending-8-tools-instead-of-80-to-prevent-hallucinations-4mca",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Dynamic Tool Filtering: Sending 8 Tools Instead of 80 to Prevent Hallucinations",
-    "en": "Dynamic Tool Filtering: Sending 8 Tools Instead of 80 to Prevent Hallucinations"
   },
   {
     "theme": "cyber",
@@ -118,16 +128,6 @@
     "credit": null,
     "fr": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "en": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-24",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-    "en": "Microsoft shares mitigations for unpatched Windows SMB flaw"
   },
   {
     "theme": "cyber",
