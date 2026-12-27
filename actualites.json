@@ -1,5 +1,45 @@
 [
   {
+    "theme": "prog",
+    "date": "2026-12-27",
+    "url": "https://dev.to/unzipworld/merge-pdfs-in-the-browser-with-pdf-lib-no-server-no-uploads-3mc6",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)",
+    "en": "Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-27",
+    "url": "https://dev.to/pawan003/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-speak-pressed-with-your-face-22c1",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face",
+    "en": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-27",
+    "url": "https://dev.to/himanshu_748/manjha-i-flew-a-makar-sankranti-kite-with-my-breath-4ig0",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Manjha | I flew a Makar Sankranti kite with my breath",
+    "en": "Manjha | I flew a Makar Sankranti kite with my breath"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-27",
+    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+    "en": "My AI Wrote a Tutorial. I Trashed It and Started Over."
+  },
+  {
     "theme": "cyber",
     "date": "2026-12-26",
     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -30,44 +70,34 @@
     "en": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
   },
   {
-    "theme": "prog",
+    "theme": "cyber",
     "date": "2026-12-26",
-    "url": "https://dev.to/alfazreviews/fixing-canonicals-redirects-and-sitemaps-in-headless-wordpress-nextjs-15-3mmm",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15",
-    "en": "Fixing Canonicals, Redirects and Sitemaps in Headless WordPress + Next.js 15"
+    "fr": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "en": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-26",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "en": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
   },
   {
     "theme": "prog",
     "date": "2026-12-26",
-    "url": "https://dev.to/vinay_5ef5435fcc23ccb8991/debugging-dawncad-agent-with-sentry-agent-tracing-a-silent-hexagonal-pocket-bug-and-real-731",
-    "src": "DEV Community",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery",
-    "en": "Debugging DawnCAD Agent with Sentry Agent Tracing: a silent hexagonal-pocket bug and real OpenCascade error recovery"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-26",
-    "url": "https://dev.to/yaregalago/how-to-track-competitor-google-ads-in-google-sheets-with-n8n-ads-transparency-center-no-login-1769",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)",
-    "en": "How to track competitor Google Ads in Google Sheets with n8n (Ads Transparency Center, no login)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-26",
-    "url": "https://dev.to/balakumaran2112/how-to-containerize-a-mern-stack-application-for-production-using-docker-4c72",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "How to Containerize a MERN Stack Application for Production Using Docker",
-    "en": "How to Containerize a MERN Stack Application for Production Using Docker"
+    "fr": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "en": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
   },
   {
     "theme": "cyber",
@@ -98,36 +128,6 @@
     "credit": null,
     "fr": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
     "en": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Singapore healthcare data breach impacts 1.1 million people",
-    "en": "Singapore healthcare data breach impacts 1.1 million people"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-    "en": "KFC Japan warns of data breach affecting up to 17.45 million customers"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "en": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
   },
   {
     "theme": "cyber",
