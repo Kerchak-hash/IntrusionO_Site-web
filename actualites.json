@@ -1,163 +1,163 @@
 [
   {
-    "theme": "prog",
-    "date": "2026-12-27",
-    "url": "https://dev.to/unzipworld/merge-pdfs-in-the-browser-with-pdf-lib-no-server-no-uploads-3mc6",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)",
-    "en": "Merge PDFs in the Browser With pdf-lib (No Server, No Uploads)"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-27",
-    "url": "https://dev.to/pawan003/one-switch-a-voice-and-a-call-bell-for-people-who-cant-move-or-speak-pressed-with-your-face-22c1",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face",
-    "en": "One Switch: A voice and a call bell for people who can't move or speak, pressed with your face"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-27",
-    "url": "https://dev.to/himanshu_748/manjha-i-flew-a-makar-sankranti-kite-with-my-breath-4ig0",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Manjha | I flew a Makar Sankranti kite with my breath",
-    "en": "Manjha | I flew a Makar Sankranti kite with my breath"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-27",
-    "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-    "en": "My AI Wrote a Tutorial. I Trashed It and Started Over."
-  },
-  {
     "theme": "cyber",
-    "date": "2026-12-26",
-    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "date": "2026-12-28",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "en": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+    "fr": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "en": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-26",
-    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "date": "2026-12-28",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "en": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+    "fr": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "en": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-26",
-    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "date": "2026-12-28",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-    "en": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+    "fr": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "en": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-26",
-    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-    "src": "BleepingComputer",
+    "date": "2026-12-28",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "en": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+    "fr": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "en": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-26",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "date": "2026-12-28",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "en": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals"
+    "fr": "Anthropic removes Claude app system scanner after privacy backlash",
+    "en": "Anthropic removes Claude app system scanner after privacy backlash"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft to disable Exchange Online basic auth by default in January",
+    "en": "Microsoft to disable Exchange Online basic auth by default in January"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Microsoft Teams now lets admins block custom file extensions",
+    "en": "Microsoft Teams now lets admins block custom file extensions"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Academic publishing giant Springer Nature hit by cyberattack",
+    "en": "Academic publishing giant Springer Nature hit by cyberattack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "en": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "en": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "en": "Blackboard Breach Triggers Global Learning Platform Outage"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-28",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "en": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
   },
   {
     "theme": "prog",
-    "date": "2026-12-26",
-    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-    "src": "BleepingComputer",
+    "date": "2026-12-28",
+    "url": "https://dev.to/imveersolanki/vercels-vercelauto-picks-your-model-per-request-heres-how-to-use-it-without-losing-track-38h1",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-    "en": "Kali Linux 2026.4 released with 5 new tools, GNOME 51"
+    "fr": "Vercel's vercel/auto picks your model per request. Here's how to use it without losing track",
+    "en": "Vercel's vercel/auto picks your model per request. Here's how to use it without losing track"
   },
   {
-    "theme": "cyber",
-    "date": "2026-12-25",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "src": "The Hacker News",
+    "theme": "prog",
+    "date": "2026-12-28",
+    "url": "https://dev.to/debatora/88-unlosbare-streitigkeiten-entschieden-was-der-erste-monat-des-gerichtshofs-daruber-verrat-wie-31ho",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "en": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
+    "fr": "88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten",
+    "en": "88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten"
   },
   {
-    "theme": "maint",
-    "date": "2026-12-25",
-    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-    "src": "BleepingComputer",
+    "theme": "prog",
+    "date": "2026-12-28",
+    "url": "https://dev.to/mayatang/compare-human-and-agent-handoffs-on-the-same-support-scenarios-af3",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-    "en": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+    "fr": "Compare Human and Agent Handoffs on the Same Support Scenarios",
+    "en": "Compare Human and Agent Handoffs on the Same Support Scenarios"
   },
   {
-    "theme": "cyber",
-    "date": "2026-12-25",
-    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-    "src": "SecurityWeek",
+    "theme": "prog",
+    "date": "2026-12-28",
+    "url": "https://dev.to/owenvancedev/i-built-a-small-nextjs-starter-for-accepting-usdc-directly-on-solana-28ll",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-    "en": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-    "en": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Three Movable Type Vulnerabilities Exploited in Attacks",
-    "en": "Three Movable Type Vulnerabilities Exploited in Attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-24",
-    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-    "en": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+    "fr": "I built a small Next.js starter for accepting USDC directly on Solana",
+    "en": "I built a small Next.js starter for accepting USDC directly on Solana"
   },
   {
     "theme": "prog",
