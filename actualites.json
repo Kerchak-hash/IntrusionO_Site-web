@@ -1,163 +1,173 @@
 [
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "date": "2026-12-29",
+    "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "en": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+    "fr": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "en": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "date": "2026-12-29",
+    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-    "en": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+    "fr": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "en": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "date": "2026-12-29",
+    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "en": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
+    "fr": "A Defensive Framework to Mitigate Agentic Attacks",
+    "en": "A Defensive Framework to Mitigate Agentic Attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "date": "2026-12-29",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-    "en": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+    "fr": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "en": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "date": "2026-12-29",
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Anthropic removes Claude app system scanner after privacy backlash",
-    "en": "Anthropic removes Claude app system scanner after privacy backlash"
+    "fr": "Red Hat takes Ansible Galaxy offline following security breach",
+    "en": "Red Hat takes Ansible Galaxy offline following security breach"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "date": "2026-12-29",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Microsoft to disable Exchange Online basic auth by default in January",
-    "en": "Microsoft to disable Exchange Online basic auth by default in January"
+    "fr": "Microsoft Defender fails to block malicious sites on iPhones",
+    "en": "Microsoft Defender fails to block malicious sites on iPhones"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "date": "2026-12-29",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Microsoft Teams now lets admins block custom file extensions",
-    "en": "Microsoft Teams now lets admins block custom file extensions"
+    "fr": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "en": "CISA confirms SonicWall auth bypass now exploited in attacks"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "date": "2026-12-29",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Academic publishing giant Springer Nature hit by cyberattack",
-    "en": "Academic publishing giant Springer Nature hit by cyberattack"
+    "fr": "Citrix discloses breach, urges customers to rotate credentials",
+    "en": "Citrix discloses breach, urges customers to rotate credentials"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "date": "2026-12-29",
+    "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-    "en": "Mistral AI Discloses Security Breach Affecting Vibe Users"
+    "fr": "CISO Conversations: James Blake, CISO of CISOs",
+    "en": "CISO Conversations: James Blake, CISO of CISOs"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "date": "2026-12-29",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-    "en": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+    "fr": "Red Hat Investigating Ansible Galaxy Hack",
+    "en": "Red Hat Investigating Ansible Galaxy Hack"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "date": "2026-12-29",
+    "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Blackboard Breach Triggers Global Learning Platform Outage",
-    "en": "Blackboard Breach Triggers Global Learning Platform Outage"
+    "fr": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+    "en": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-28",
-    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "date": "2026-12-29",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
     "src": "SecurityWeek",
     "img": null,
     "credit": null,
-    "fr": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-    "en": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+    "fr": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "en": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-29",
+    "url": "https://dev.to/jronegit/cloud-cost-optimization-how-to-cut-your-aws-and-azure-bill-3od8",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Cloud Cost Optimization: How to Cut Your AWS and Azure Bill",
+    "en": "Cloud Cost Optimization: How to Cut Your AWS and Azure Bill"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-29",
+    "url": "https://dev.to/muhammad_tahir_64/technical-seo-checklist-for-clinic-websites-4j6h",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Technical SEO Checklist for Clinic Websites",
+    "en": "Technical SEO Checklist for Clinic Websites"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-29",
+    "url": "https://dev.to/toproleseu/europes-tech-job-market-in-week-52-42830-open-roles-hiring-flows-and-the-technologies-employers-2o4m",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Europe's Tech Job Market in Week 52: 42,830 Open Roles, Hiring Flows and the Technologies Employers Want",
+    "en": "Europe's Tech Job Market in Week 52: 42,830 Open Roles, Hiring Flows and the Technologies Employers Want"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-29",
+    "url": "https://dev.to/jronegit/practical-security-checklist-before-selling-or-donating-an-old-laptop-or-phone-39p7",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Practical Security Checklist Before Selling or Donating an Old Laptop or Phone",
+    "en": "Practical Security Checklist Before Selling or Donating an Old Laptop or Phone"
   },
   {
     "theme": "prog",
     "date": "2026-12-28",
-    "url": "https://dev.to/imveersolanki/vercels-vercelauto-picks-your-model-per-request-heres-how-to-use-it-without-losing-track-38h1",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "Vercel's vercel/auto picks your model per request. Here's how to use it without losing track",
-    "en": "Vercel's vercel/auto picks your model per request. Here's how to use it without losing track"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-28",
-    "url": "https://dev.to/debatora/88-unlosbare-streitigkeiten-entschieden-was-der-erste-monat-des-gerichtshofs-daruber-verrat-wie-31ho",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten",
-    "en": "88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-28",
-    "url": "https://dev.to/mayatang/compare-human-and-agent-handoffs-on-the-same-support-scenarios-af3",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Compare Human and Agent Handoffs on the Same Support Scenarios",
-    "en": "Compare Human and Agent Handoffs on the Same Support Scenarios"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-28",
-    "url": "https://dev.to/owenvancedev/i-built-a-small-nextjs-starter-for-accepting-usdc-directly-on-solana-28ll",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "I built a small Next.js starter for accepting USDC directly on Solana",
-    "en": "I built a small Next.js starter for accepting USDC directly on Solana"
+    "fr": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "These are the Copilot skills GitHub employees use every day",
     "en": "These are the Copilot skills GitHub employees use every day"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-18",
-    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Adding custom CodeQL queries to Code Scanning",
-    "en": "Adding custom CodeQL queries to Code Scanning"
   }
 ]
