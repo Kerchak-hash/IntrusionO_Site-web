@@ -1,163 +1,173 @@
 [
   {
+    "theme": "prog",
+    "date": "2026-12-31",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "en": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "en": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "en": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "en": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
+  },
+  {
     "theme": "maint",
-    "date": "2026-12-30",
-    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-    "en": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-    "en": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-    "en": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "en": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "date": "2026-12-31",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Webinar: Why protecting passwords is no longer enough",
-    "en": "Webinar: Why protecting passwords is no longer enough"
+    "fr": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "en": "New Vim flaw allows Linux, macOS command execution when opening files"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+    "en": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "en": "Third VMware vCenter Flaw Flagged as Exploited in Two Months"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "en": "Zoho Customer Data Exfiltrated in Social Engineering Attack"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "src": "SecurityWeek",
+    "img": null,
+    "credit": null,
+    "fr": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "en": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-31",
+    "url": "https://dev.to/alexanderhollingsworth/build-a-cross-agency-response-workflow-4lfc",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Build a cross-agency response workflow",
+    "en": "Build a cross-agency response workflow"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-31",
+    "url": "https://dev.to/simantdhakal/it-support-technician-in-canada-in-2027-the-35-median-is-not-the-entry-wage-5971",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage",
+    "en": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-31",
+    "url": "https://dev.to/atul_/building-an-in-app-notification-service-a-simpler-knock-and-novu-alternative-3a0a",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "building an in-app notification service: a simpler knock and novu alternative",
+    "en": "building an in-app notification service: a simpler knock and novu alternative"
+  },
+  {
+    "theme": "prog",
+    "date": "2026-12-31",
+    "url": "https://dev.to/itsparsa666/i-built-a-free-cloud-gpu-cost-calculator-comparing-11-providers-runpod-vastai-cloreai-more-e76",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)",
+    "en": "I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)"
   },
   {
     "theme": "cyber",
     "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "26-year-old Linux glibc flaw gives hackers root on most distros",
-    "en": "26-year-old Linux glibc flaw gives hackers root on most distros"
+    "fr": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "en": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
   },
   {
     "theme": "cyber",
     "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "Coinbase says Christmas Day hack didn't affect customer funds",
-    "en": "Coinbase says Christmas Day hack didn't affect customer funds"
+    "fr": "Princess Cruises phishing emails use real customer booking data",
+    "en": "Princess Cruises phishing emails use real customer booking data"
   },
   {
     "theme": "cyber",
     "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-    "en": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Oscar Health Data Breaches Impact 8.1 Million People",
-    "en": "Oscar Health Data Breaches Impact 8.1 Million People"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-    "en": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-    "en": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-    "src": "SecurityWeek",
-    "img": null,
-    "credit": null,
-    "fr": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-    "en": "ezTaxReturn Data Breach Impacts 2.6 Million People"
+    "fr": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "en": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes"
   },
   {
     "theme": "prog",
     "date": "2026-12-30",
-    "url": "https://dev.to/umangmonkreader/i-built-a-pdf-parser-that-detects-chapters-inside-scanned-books-and-a-tts-api-at-0009min-39lo",
-    "src": "DEV Community",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "src": "GitHub Blog",
     "img": null,
     "credit": null,
-    "fr": "I built a PDF parser that detects chapters inside scanned books — and a TTS API at $0.009/min",
-    "en": "I built a PDF parser that detects chapters inside scanned books — and a TTS API at $0.009/min"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-30",
-    "url": "https://dev.to/tiagovilasboas/limite-semanal-do-claude-code-como-gastar-menos-tokens-com-o-downshift-2e5e",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Limite semanal do Claude Code: como gastar menos tokens com o Downshift",
-    "en": "Limite semanal do Claude Code: como gastar menos tokens com o Downshift"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-30",
-    "url": "https://dev.to/stark97/we-asked-two-agents-to-pick-16-decisions-that-would-last-they-got-9-and-8-right-49hd",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right.",
-    "en": "We asked two agents to pick 16 decisions that would last. They got 9 and 8 right."
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://dev.to/unicornbharat/your-ai-coding-agent-can-leak-your-supabase-keys-lock-down-rls-before-you-vibe-code-5dak",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code",
-    "en": "Your AI Coding Agent Can Leak Your Supabase Keys — Lock Down RLS Before You Vibe-Code"
+    "fr": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
   },
   {
     "theme": "prog",
@@ -188,15 +198,5 @@
     "credit": null,
     "fr": "What if your data analytics agent can learn in between requests?",
     "en": "What if your data analytics agent can learn in between requests?"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-21",
-    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "src": "GitHub Blog",
-    "img": null,
-    "credit": null,
-    "fr": "Highlights from Git 2.98",
-    "en": "Highlights from Git 2.98"
   }
 ]
