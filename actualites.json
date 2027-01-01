@@ -1,53 +1,123 @@
 [
   {
+    "theme": "cyber",
+    "date": "2027-01-01",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "en": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count"
+  },
+  {
     "theme": "prog",
-    "date": "2026-12-31",
-    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "date": "2027-01-01",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "en": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
+    "fr": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "en": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-31",
-    "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "date": "2027-01-01",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-    "en": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+    "fr": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "en": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-31",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "date": "2027-01-01",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "en": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+    "fr": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "en": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
   },
   {
     "theme": "cyber",
-    "date": "2026-12-31",
-    "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-    "src": "The Hacker News",
-    "img": null,
-    "credit": null,
-    "fr": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-    "en": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
-  },
-  {
-    "theme": "maint",
-    "date": "2026-12-31",
-    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "date": "2027-01-01",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
     "src": "BleepingComputer",
     "img": null,
     "credit": null,
-    "fr": "New Vim flaw allows Linux, macOS command execution when opening files",
-    "en": "New Vim flaw allows Linux, macOS command execution when opening files"
+    "fr": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "en": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies"
+  },
+  {
+    "theme": "prog",
+    "date": "2027-01-01",
+    "url": "https://dev.to/humanpatch/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill-303o",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill",
+    "en": "The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill"
+  },
+  {
+    "theme": "prog",
+    "date": "2027-01-01",
+    "url": "https://dev.to/muhammadhuraizasghar/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learned-to-re-read-a6h",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Build log: the tool list changed mid-pagination, so my runner learned to re-read",
+    "en": "Build log: the tool list changed mid-pagination, so my runner learned to re-read"
+  },
+  {
+    "theme": "prog",
+    "date": "2027-01-01",
+    "url": "https://dev.to/aisandboxhunt/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-december-their-free-tiers-are-another-k5e",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story",
+    "en": "Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story"
+  },
+  {
+    "theme": "prog",
+    "date": "2027-01-01",
+    "url": "https://dev.to/pollybase/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-2a75",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See",
+    "en": "Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "en": "Virginia declares state of emergency over escalating AI cyberattacks"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "en": "Anthropic confirms failed cyberattacks amid Google AI breach"
+  },
+  {
+    "theme": "cyber",
+    "date": "2026-12-31",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "src": "BleepingComputer",
+    "img": null,
+    "credit": null,
+    "fr": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "en": "Vail Resorts data breach exposed personal info of 8.9 million guests"
   },
   {
     "theme": "cyber",
@@ -88,76 +158,6 @@
     "credit": null,
     "fr": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
     "en": "US Government Names Crypto Algorithms at Risk From AI Discoveries"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-31",
-    "url": "https://dev.to/alexanderhollingsworth/build-a-cross-agency-response-workflow-4lfc",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Build a cross-agency response workflow",
-    "en": "Build a cross-agency response workflow"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-31",
-    "url": "https://dev.to/simantdhakal/it-support-technician-in-canada-in-2027-the-35-median-is-not-the-entry-wage-5971",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage",
-    "en": "IT Support Technician in Canada in 2027: The $35 Median Is Not the Entry Wage"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-31",
-    "url": "https://dev.to/atul_/building-an-in-app-notification-service-a-simpler-knock-and-novu-alternative-3a0a",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "building an in-app notification service: a simpler knock and novu alternative",
-    "en": "building an in-app notification service: a simpler knock and novu alternative"
-  },
-  {
-    "theme": "prog",
-    "date": "2026-12-31",
-    "url": "https://dev.to/itsparsa666/i-built-a-free-cloud-gpu-cost-calculator-comparing-11-providers-runpod-vastai-cloreai-more-e76",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)",
-    "en": "I Built a Free Cloud GPU Cost Calculator Comparing 11 Providers (RunPod, Vast.ai, Clore.ai & More)"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "en": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Princess Cruises phishing emails use real customer booking data",
-    "en": "Princess Cruises phishing emails use real customer booking data"
-  },
-  {
-    "theme": "cyber",
-    "date": "2026-12-30",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-    "src": "BleepingComputer",
-    "img": null,
-    "credit": null,
-    "fr": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-    "en": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes"
   },
   {
     "theme": "prog",
