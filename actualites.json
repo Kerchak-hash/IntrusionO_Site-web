@@ -1,43 +1,83 @@
 [
   {
     "theme": "cyber",
-    "date": "2027-01-01",
-    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "date": "2027-01-02",
+    "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
     "src": "The Hacker News",
     "img": null,
     "credit": null,
-    "fr": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-    "en": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count"
+    "fr": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "en": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down"
+  },
+  {
+    "theme": "cyber",
+    "date": "2027-01-02",
+    "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "en": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses"
+  },
+  {
+    "theme": "cyber",
+    "date": "2027-01-02",
+    "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "en": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software"
+  },
+  {
+    "theme": "cyber",
+    "date": "2027-01-02",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "src": "The Hacker News",
+    "img": null,
+    "credit": null,
+    "fr": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "en": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction"
   },
   {
     "theme": "prog",
-    "date": "2027-01-01",
-    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-    "src": "The Hacker News",
+    "date": "2027-01-02",
+    "url": "https://dev.to/theodore_vasquez/telegram-spambot-diagnostics-appeal-playbook-temporary-vs-permanent-limits-1gpf",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-    "en": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
+    "fr": "Telegram @SpamBot Diagnostics & Appeal Playbook: Temporary vs Permanent Limits",
+    "en": "Telegram @SpamBot Diagnostics & Appeal Playbook: Temporary vs Permanent Limits"
   },
   {
     "theme": "cyber",
-    "date": "2027-01-01",
-    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-    "src": "The Hacker News",
+    "date": "2027-01-02",
+    "url": "https://dev.to/orca_forge/how-to-use-hacker-news-post-times-to-set-ai-update-check-intervals-1dgb",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-    "en": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+    "fr": "How to Use Hacker News Post Times to Set AI Update Check Intervals",
+    "en": "How to Use Hacker News Post Times to Set AI Update Check Intervals"
   },
   {
-    "theme": "cyber",
-    "date": "2027-01-01",
-    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-    "src": "The Hacker News",
+    "theme": "prog",
+    "date": "2027-01-02",
+    "url": "https://dev.to/aws-builders/7-more-tricky-aws-interview-questions-part-2-4p7p",
+    "src": "DEV Community",
     "img": null,
     "credit": null,
-    "fr": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-    "en": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+    "fr": "7 More Tricky AWS Interview Questions (Part 2)",
+    "en": "7 More Tricky AWS Interview Questions (Part 2)"
+  },
+  {
+    "theme": "prog",
+    "date": "2027-01-02",
+    "url": "https://dev.to/insidethediv/login-page-design-ideas-team-at-a-big-screen-53mh",
+    "src": "DEV Community",
+    "img": null,
+    "credit": null,
+    "fr": "Login Page Design Ideas: Team at a Big Screen",
+    "en": "Login Page Design Ideas: Team at a Big Screen"
   },
   {
     "theme": "cyber",
@@ -48,46 +88,6 @@
     "credit": null,
     "fr": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
     "en": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies"
-  },
-  {
-    "theme": "prog",
-    "date": "2027-01-01",
-    "url": "https://dev.to/humanpatch/the-zero-backend-indie-architecture-checklist-5-tools-without-a-monthly-server-bill-303o",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill",
-    "en": "The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill"
-  },
-  {
-    "theme": "prog",
-    "date": "2027-01-01",
-    "url": "https://dev.to/muhammadhuraizasghar/build-log-the-tool-list-changed-mid-pagination-so-my-runner-learned-to-re-read-a6h",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Build log: the tool list changed mid-pagination, so my runner learned to re-read",
-    "en": "Build log: the tool list changed mid-pagination, so my runner learned to re-read"
-  },
-  {
-    "theme": "prog",
-    "date": "2027-01-01",
-    "url": "https://dev.to/aisandboxhunt/only-6-of-105-ai-sandbox-providers-changed-a-list-price-in-december-their-free-tiers-are-another-k5e",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story",
-    "en": "Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story"
-  },
-  {
-    "theme": "prog",
-    "date": "2027-01-01",
-    "url": "https://dev.to/pollybase/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-2a75",
-    "src": "DEV Community",
-    "img": null,
-    "credit": null,
-    "fr": "Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See",
-    "en": "Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See"
   },
   {
     "theme": "cyber",
